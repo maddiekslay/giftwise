@@ -12,6 +12,7 @@ If the AI call fails, a simple keyword fallback still returns results so a live 
 import json
 import os
 import re
+import time
 import urllib.parse
 
 import pandas as pd
@@ -78,6 +79,36 @@ def shop_link(name):
 
 # ---------------------------------------------------------------- LLM calls
 
+_MODEL_CACHE = set()
+_MODEL_ORDER = []
+
+
+def gemini_models(api_key):
+    """Ask Google which models this key can use, and return Flash models, best first."""
+    if _MODEL_ORDER and _MODEL_CACHE:
+        return [m for m in _MODEL_ORDER if m in _MODEL_CACHE]
+    names = []
+    try:
+        r = requests.get("https://generativelanguage.googleapis.com/v1beta/models",
+                         headers={"x-goog-api-key": api_key}, params={"pageSize": 200}, timeout=20)
+        for m in r.json().get("models", []):
+            n = m.get("name", "").removeprefix("models/")
+            if ("flash" in n and "generateContent" in m.get("supportedGenerationMethods", [])
+                    and not any(x in n for x in ("image", "tts", "audio", "live", "thinking", "exp"))):
+                names.append(n)
+    except Exception:
+        pass
+
+    def rank(n):  # prefer stable "-latest" aliases, then newer version numbers, non-lite first
+        ver = re.findall(r"(\d+(?:\.\d+)?)", n)
+        return ("latest" not in n, -(float(ver[0]) if ver else 0), "lite" in n, "preview" in n, n)
+
+    names = sorted(set(names), key=rank)[:6] or ["gemini-flash-latest", "gemini-flash-lite-latest"]
+    _MODEL_ORDER[:] = names
+    _MODEL_CACHE.update(names)
+    return names
+
+
 def call_llm(prompt, provider, api_key, model=None, temperature=0.4):
     """Returns parsed JSON from the model. Supports Gemini (free tier) and OpenAI."""
     if provider == "gemini":
@@ -85,18 +116,24 @@ def call_llm(prompt, provider, api_key, model=None, temperature=0.4):
             "contents": [{"parts": [{"text": prompt}]}],
             "generationConfig": {"temperature": temperature, "responseMimeType": "application/json"},
         }
-        # Try the chosen model, then backups (model names change over time).
-        models = [m for m in [model, "gemini-flash-latest", "gemini-2.5-flash", "gemini-2.0-flash"] if m]
-        errors = []
-        for m in models:
-            url = f"https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent"
-            r = requests.post(url, headers={"x-goog-api-key": api_key}, json=body, timeout=45)
-            if r.ok:
-                text = r.json()["candidates"][0]["content"]["parts"][0]["text"]
+        # Try the chosen model, then whatever Flash models Google currently offers.
+        models = ([model] if model else []) + gemini_models(api_key)
+        errors, text = [], None
+        for attempt in range(2):  # second pass waits a moment, for "high demand" errors
+            for m in models:
+                url = f"https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent"
+                r = requests.post(url, headers={"x-goog-api-key": api_key}, json=body, timeout=45)
+                if r.ok:
+                    text = r.json()["candidates"][0]["content"]["parts"][0]["text"]
+                    break
+                errors.append(f"{m}: HTTP {r.status_code} {r.text[:150]}")
+                if r.status_code == 404:
+                    _MODEL_CACHE.discard(m)
+            if text is not None:
                 break
-            errors.append(f"{m}: HTTP {r.status_code} {r.text[:150]}")
-        else:
-            raise RuntimeError(" | ".join(errors))
+            time.sleep(2)
+        if text is None:
+            raise RuntimeError(" | ".join(errors[-6:]))
     elif provider == "openai":
         model = model or "gpt-4o-mini"
         r = requests.post(
