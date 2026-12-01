@@ -1,0 +1,211 @@
+"""Core logic for the AI Gift Finder (no UI here, so it can be tested on its own).
+
+Pipeline:
+  1. UNDERSTAND  - the LLM turns a messy, free-text request into a structured gift profile.
+  2. RETRIEVE    - we search our own gift catalog (gifts.csv) for candidates that fit
+                   the budget, recipient, and interests (this is the RAG / grounding step).
+  3. RECOMMEND   - the LLM may ONLY choose from those retrieved candidates, and writes a
+                   personal "why this fits" for each. Any ID not in the candidate list is thrown out,
+                   so the app cannot invent products.
+If the AI call fails, a simple keyword fallback still returns results so a live demo never dies.
+"""
+import json
+import os
+import re
+import urllib.parse
+
+import pandas as pd
+import requests
+from sklearn.feature_extraction.text import TfidfVectorizer
+from sklearn.metrics.pairwise import cosine_similarity
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+
+# ---------------------------------------------------------------- catalog / retrieval
+
+def load_catalog(path=os.path.join(HERE, "gifts.csv")):
+    df = pd.read_csv(path)
+    df["search_text"] = (
+        df["name"] + ". " + df["description"] + " Tags: " + df["tags"]
+        + ". For: " + df["recipients"] + ". Type: " + df["gift_type"]
+    ).str.lower()
+    return df
+
+
+class Retriever:
+    def __init__(self, df):
+        self.df = df.reset_index(drop=True)
+        self.vec = TfidfVectorizer(ngram_range=(1, 2), stop_words="english")
+        self.matrix = self.vec.fit_transform(self.df["search_text"])
+
+    def search(self, profile, k=15):
+        df = self.df.copy()
+        interests = [i.lower() for i in profile.get("interests", [])]
+        query = " ".join(
+            [profile.get("search_query", "")] + interests * 2  # weight interests double
+            + [profile.get("occasion", ""), profile.get("recipient", ""), profile.get("gift_style", "")]
+        ).lower()
+        sims = cosine_similarity(self.vec.transform([query]), self.matrix).ravel()
+        df["score"] = sims
+
+        # Budget filter: the cheapest version must fit the budget.
+        bmax = profile.get("budget_max")
+        bmin = profile.get("budget_min")
+        if isinstance(bmax, (int, float)) and bmax > 0:
+            df = df[df["price_low"] <= bmax]
+        if isinstance(bmin, (int, float)) and bmin > 0:
+            df = df[df["price_high"] >= bmin]
+
+        # Recipient-type nudge (kid gifts for kids, etc.)
+        rtype = (profile.get("recipient_type") or "").lower()
+        if rtype:
+            match = df["recipients"].str.contains(rtype, case=False) | df["recipients"].str.contains("any")
+            df.loc[match, "score"] += 0.05
+            if rtype == "kid":
+                df = df[match]
+
+        # Remove things they already own / want to avoid
+        for bad in profile.get("avoid", []) + profile.get("already_owns", []):
+            bad = bad.lower().strip()
+            if len(bad) > 2:
+                df = df[~df["name"].str.lower().str.contains(re.escape(bad))]
+
+        return df.sort_values("score", ascending=False).head(k)
+
+
+def shop_link(name):
+    return "https://www.google.com/search?tbm=shop&q=" + urllib.parse.quote_plus(name)
+
+# ---------------------------------------------------------------- LLM calls
+
+def call_llm(prompt, provider, api_key, model=None, temperature=0.4):
+    """Returns parsed JSON from the model. Supports Gemini (free tier) and OpenAI."""
+    if provider == "gemini":
+        model = model or "gemini-2.5-flash"
+        url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
+        body = {
+            "contents": [{"parts": [{"text": prompt}]}],
+            "generationConfig": {"temperature": temperature, "responseMimeType": "application/json"},
+        }
+        r = requests.post(url, params={"key": api_key}, json=body, timeout=45)
+        r.raise_for_status()
+        text = r.json()["candidates"][0]["content"]["parts"][0]["text"]
+    elif provider == "openai":
+        model = model or "gpt-4o-mini"
+        r = requests.post(
+            "https://api.openai.com/v1/chat/completions",
+            headers={"Authorization": f"Bearer {api_key}"},
+            json={"model": model, "temperature": temperature,
+                  "response_format": {"type": "json_object"},
+                  "messages": [{"role": "user", "content": prompt}]},
+            timeout=45,
+        )
+        r.raise_for_status()
+        text = r.json()["choices"][0]["message"]["content"]
+    else:
+        raise ValueError("No AI provider configured")
+    text = text.strip().removeprefix("```json").removesuffix("```").strip()
+    return json.loads(text)
+
+
+UNDERSTAND_PROMPT = """You are the intake step of a gift recommendation app.
+Read the shopper's request and extract a gift profile. Infer sensibly, but do not invent facts.
+
+Shopper request:
+\"\"\"{request}\"\"\"
+
+Return ONLY JSON with these keys:
+- "recipient": short description, e.g. "dad, just retired"
+- "recipient_type": one of "kid","teen","adult","senior","partner","parent","coworker","friend"
+- "occasion": e.g. "retirement", "birthday", "" if unknown
+- "interests": list of 2-6 short lowercase interest keywords (include related hobbies, e.g. fly fishing -> "fishing","outdoors")
+- "already_owns": list of things they already have (short nouns), [] if none
+- "avoid": list of things to avoid, [] if none
+- "budget_min": number or null
+- "budget_max": number or null (if a single budget like "$75" is given, use it as budget_max)
+- "gift_style": one of "practical","experience","sentimental","fun","luxury","consumable","" if unclear
+- "search_query": one sentence describing the ideal gift, used to search a catalog
+- "missing_info": one short follow-up question that would most improve results, or "" if none
+"""
+
+RECOMMEND_PROMPT = """You are a thoughtful personal gift advisor.
+Shopper request: \"\"\"{request}\"\"\"
+Gift profile: {profile}
+
+You may ONLY recommend items from this candidate list (from our gift catalog). Never invent items.
+{candidates}
+
+Pick the best 3 (or fewer if fewer fit). Rules:
+- Respect the budget. Skip anything that duplicates what they already own or should avoid.
+- Prefer variety (e.g. not three items of the same kind).
+- The "why" must reference specific details from the shopper's request, in 1-2 warm, plain sentences.
+
+Return ONLY JSON:
+{{"picks": [{{"id": "G001", "why": "...", "personal_touch": "a short idea to make it more personal"}}],
+  "summary": "one sentence summarizing the overall approach"}}
+"""
+
+
+def understand(request, provider, api_key, model=None):
+    p = call_llm(UNDERSTAND_PROMPT.format(request=request), provider, api_key, model, temperature=0.2)
+    for key in ("interests", "already_owns", "avoid"):
+        if not isinstance(p.get(key), list):
+            p[key] = []
+    for key in ("budget_min", "budget_max"):
+        try:
+            p[key] = float(p[key]) if p.get(key) not in (None, "") else None
+        except (TypeError, ValueError):
+            p[key] = None
+    return p
+
+
+def recommend(request, profile, candidates, provider, api_key, model=None):
+    lines = "\n".join(
+        f'- {r.id} | {r.name} | {r.description} | ${r.price_low}-${r.price_high} | tags: {r.tags}'
+        for r in candidates.itertuples()
+    )
+    shown_profile = {k: v for k, v in profile.items() if k != "missing_info"}
+    out = call_llm(
+        RECOMMEND_PROMPT.format(request=request, profile=json.dumps(shown_profile), candidates=lines),
+        provider, api_key, model,
+    )
+    valid_ids = set(candidates["id"])
+    picks = [p for p in out.get("picks", []) if p.get("id") in valid_ids]  # anti-hallucination guard
+    return picks[:3], out.get("summary", "")
+
+# ---------------------------------------------------------------- fallback (no AI)
+
+STOP = set("a an the for my his her their is just and or but with who to of in on at loves likes he she they has have all gear budget around about under".split())
+
+def fallback_profile(request):
+    budget = re.findall(r"\$\s?(\d+)", request)
+    words = [w for w in re.findall(r"[a-z]+", request.lower()) if w not in STOP and len(w) > 2]
+    return {"recipient": "", "recipient_type": "", "occasion": "", "interests": words[:6],
+            "already_owns": [], "avoid": [], "budget_min": None,
+            "budget_max": float(budget[-1]) if budget else None, "gift_style": "",
+            "search_query": request, "missing_info": ""}
+
+
+def find_gifts(request, retriever, provider=None, api_key=None, model=None):
+    """Full pipeline. Returns dict with profile, candidates, picks, summary, mode, error."""
+    result = {"mode": "ai", "error": None}
+    try:
+        if not api_key:
+            raise RuntimeError("No API key set")
+        profile = understand(request, provider, api_key, model)
+        candidates = retriever.search(profile)
+        if candidates.empty:  # budget too tight etc. -> relax filters
+            relaxed = dict(profile, budget_min=None, recipient_type="")
+            candidates = retriever.search(relaxed)
+        picks, summary = recommend(request, profile, candidates, provider, api_key, model)
+        if not picks:
+            raise RuntimeError("Model returned no valid catalog picks")
+    except Exception as e:  # keep the demo alive
+        result.update(mode="fallback", error=str(e)[:200])
+        profile = fallback_profile(request)
+        candidates = retriever.search(profile)
+        picks = [{"id": i, "why": "Matched on keywords from your request.", "personal_touch": ""}
+                 for i in candidates["id"].head(3)]
+        summary = "Basic keyword matching (AI step unavailable)."
+    result.update(profile=profile, candidates=candidates, picks=picks, summary=summary)
+    return result
