@@ -65,8 +65,11 @@ class Retriever:
             if rtype == "kid":
                 df = df[match]
 
-        # Remove things they already own / want to avoid
+        # Remove things they already own / want to avoid (but never their interests)
+        keep = set(interests)
         for bad in profile.get("avoid", []) + profile.get("already_owns", []):
+            if bad.lower().strip() in keep:
+                continue
             bad = bad.lower().strip()
             if len(bad) > 2:
                 df = df[~df["name"].str.lower().str.contains(re.escape(bad))]
@@ -181,8 +184,9 @@ Return ONLY JSON with these keys:
 - "recipient_type": one of "kid","teen","adult","senior","partner","parent","coworker","friend"
 - "occasion": e.g. "retirement", "birthday", "" if unknown
 - "interests": list of 2-6 short lowercase interest keywords (include related hobbies, e.g. fly fishing -> "fishing","outdoors")
-- "already_owns": list of things they already have (short nouns), [] if none
-- "avoid": list of things to avoid, [] if none
+- "already_owns": specific items the shopper says the person already has (short nouns, e.g. "gear"), [] if none.
+  Liking or using something is an INTEREST, not something they own (e.g. "drinks coffee" -> interest "coffee").
+- "avoid": only things the shopper explicitly says to avoid or the person dislikes, [] if none. Never put interests here.
 - "budget_min": number or null
 - "budget_max": number or null (if a single budget like "$75" is given, use it as budget_max)
 - "gift_style": one of "practical","experience","sentimental","fun","luxury","consumable","" if unclear
@@ -197,7 +201,7 @@ Gift profile: {profile}
 You may ONLY recommend items from this candidate list (from our gift catalog). Never invent items.
 {candidates}
 
-Pick the best 3 (or fewer if fewer fit). Rules:
+Pick the best 3 (only fewer if fewer than 3 candidates fit the budget). Rules:
 - Respect the budget. Skip anything that duplicates what they already own or should avoid.
 - Prefer variety (e.g. not three items of the same kind).
 - The "why" must reference specific details from the shopper's request, in 1-2 warm, plain sentences.
