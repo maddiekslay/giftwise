@@ -114,7 +114,8 @@ def call_llm(prompt, provider, api_key, model=None, temperature=0.4):
     if provider == "gemini":
         body = {
             "contents": [{"parts": [{"text": prompt}]}],
-            "generationConfig": {"temperature": temperature, "responseMimeType": "application/json"},
+            "generationConfig": {"temperature": temperature, "responseMimeType": "application/json",
+                                 "maxOutputTokens": 4096},
         }
         # Try the chosen model, then whatever Flash models Google currently offers.
         models = ([model] if model else []) + gemini_models(api_key)
@@ -124,8 +125,13 @@ def call_llm(prompt, provider, api_key, model=None, temperature=0.4):
                 url = f"https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent"
                 r = requests.post(url, headers={"x-goog-api-key": api_key}, json=body, timeout=45)
                 if r.ok:
-                    text = r.json()["candidates"][0]["content"]["parts"][0]["text"]
-                    break
+                    try:
+                        parts = r.json()["candidates"][0]["content"]["parts"]
+                        raw = "".join(p.get("text", "") for p in parts if not p.get("thought"))
+                        return parse_json(raw)
+                    except Exception as e:  # bad/cut-off JSON -> try the next model
+                        errors.append(f"{m}: unreadable reply ({e})")
+                        continue
                 errors.append(f"{m}: HTTP {r.status_code} {r.text[:150]}")
                 if r.status_code == 404:
                     _MODEL_CACHE.discard(m)
@@ -148,12 +154,24 @@ def call_llm(prompt, provider, api_key, model=None, temperature=0.4):
         text = r.json()["choices"][0]["message"]["content"]
     else:
         raise ValueError("No AI provider configured")
-    text = text.strip().removeprefix("```json").removesuffix("```").strip()
-    return json.loads(text)
+    return parse_json(text)
+
+
+def parse_json(text):
+    """Pull the JSON object out of a model reply, tolerating code fences or extra words."""
+    text = text.strip().removeprefix("```json").removeprefix("```").removesuffix("```").strip()
+    try:
+        return json.loads(text)
+    except json.JSONDecodeError:
+        start, end = text.find("{"), text.rfind("}")
+        if start == -1 or end <= start:
+            raise
+        return json.loads(text[start:end + 1])
 
 
 UNDERSTAND_PROMPT = """You are the intake step of a gift recommendation app.
 Read the shopper's request and extract a gift profile. Infer sensibly, but do not invent facts.
+If the request has "Update:" lines, they are follow-up changes and override earlier details.
 
 Shopper request:
 \"\"\"{request}\"\"\"

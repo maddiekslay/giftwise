@@ -99,7 +99,7 @@ if res:
         c3.markdown(f"**Budget:** {'up to $' + format(bmax, '.0f') if bmax else 'not set'}")
         if p.get("interests"):
             st.markdown("**Interests:** " + ", ".join(p["interests"]))
-        skip = p.get("already_owns", []) + p.get("avoid", [])
+        skip = list(dict.fromkeys(p.get("already_owns", []) + p.get("avoid", [])))  # no repeats
         if skip:
             st.markdown("**Avoiding:** " + ", ".join(skip))
 
