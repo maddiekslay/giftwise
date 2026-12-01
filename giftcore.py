@@ -102,11 +102,11 @@ def gemini_models(api_key):
     except Exception:
         pass
 
-    def rank(n):  # prefer stable "-latest" aliases, then newer version numbers, non-lite first
+    def rank(n):  # prefer stable "-latest" aliases, fast "lite" first, then newer versions
         ver = re.findall(r"(\d+(?:\.\d+)?)", n)
-        return ("latest" not in n, -(float(ver[0]) if ver else 0), "lite" in n, "preview" in n, n)
+        return ("latest" not in n, "lite" not in n, "preview" in n, -(float(ver[0]) if ver else 0), n)
 
-    names = sorted(set(names), key=rank)[:6] or ["gemini-flash-latest", "gemini-flash-lite-latest"]
+    names = sorted(set(names), key=rank)[:5] or ["gemini-flash-lite-latest", "gemini-flash-latest"]
     _MODEL_ORDER[:] = names
     _MODEL_CACHE.update(names)
     return names
@@ -123,10 +123,19 @@ def call_llm(prompt, provider, api_key, model=None, temperature=0.4):
         # Try the chosen model, then whatever Flash models Google currently offers.
         models = ([model] if model else []) + gemini_models(api_key)
         errors, text = [], None
+        deadline = time.time() + 40  # never make the audience wait longer than this
         for attempt in range(2):  # second pass waits a moment, for "high demand" errors
             for m in models:
+                left = deadline - time.time()
+                if left < 3:
+                    break
                 url = f"https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent"
-                r = requests.post(url, headers={"x-goog-api-key": api_key}, json=body, timeout=45)
+                try:
+                    r = requests.post(url, headers={"x-goog-api-key": api_key}, json=body,
+                                      timeout=(5, min(18, left)))
+                except requests.RequestException as e:  # slow/stuck model -> try the next one
+                    errors.append(f"{m}: {type(e).__name__}")
+                    continue
                 if r.ok:
                     try:
                         parts = r.json()["candidates"][0]["content"]["parts"]
