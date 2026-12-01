@@ -86,6 +86,8 @@ if res:
     p = res["profile"]
     if res["mode"] == "fallback":
         st.info("AI step unavailable right now, so these are basic keyword matches from the catalog.")
+        with st.expander("Technical details"):
+            st.code(res.get("error") or "unknown")
 
     # Step 1: show what the AI understood (transparency)
     with st.container(border=True):

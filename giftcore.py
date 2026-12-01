@@ -81,15 +81,22 @@ def shop_link(name):
 def call_llm(prompt, provider, api_key, model=None, temperature=0.4):
     """Returns parsed JSON from the model. Supports Gemini (free tier) and OpenAI."""
     if provider == "gemini":
-        model = model or "gemini-2.5-flash"
-        url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
         body = {
             "contents": [{"parts": [{"text": prompt}]}],
             "generationConfig": {"temperature": temperature, "responseMimeType": "application/json"},
         }
-        r = requests.post(url, params={"key": api_key}, json=body, timeout=45)
-        r.raise_for_status()
-        text = r.json()["candidates"][0]["content"]["parts"][0]["text"]
+        # Try the chosen model, then backups (model names change over time).
+        models = [m for m in [model, "gemini-flash-latest", "gemini-2.5-flash", "gemini-2.0-flash"] if m]
+        errors = []
+        for m in models:
+            url = f"https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent"
+            r = requests.post(url, headers={"x-goog-api-key": api_key}, json=body, timeout=45)
+            if r.ok:
+                text = r.json()["candidates"][0]["content"]["parts"][0]["text"]
+                break
+            errors.append(f"{m}: HTTP {r.status_code} {r.text[:150]}")
+        else:
+            raise RuntimeError(" | ".join(errors))
     elif provider == "openai":
         model = model or "gpt-4o-mini"
         r = requests.post(
@@ -201,7 +208,10 @@ def find_gifts(request, retriever, provider=None, api_key=None, model=None):
         if not picks:
             raise RuntimeError("Model returned no valid catalog picks")
     except Exception as e:  # keep the demo alive
-        result.update(mode="fallback", error=str(e)[:200])
+        msg = str(e)
+        if api_key:
+            msg = msg.replace(api_key, "[key hidden]")  # never show the key on screen
+        result.update(mode="fallback", error=msg[:600])
         profile = fallback_profile(request)
         candidates = retriever.search(profile)
         picks = [{"id": i, "why": "Matched on keywords from your request.", "personal_touch": ""}
