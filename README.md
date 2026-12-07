@@ -8,7 +8,7 @@ Describe a person in plain words → GiftWise understands the details, searches 
 |---|---|
 | `app.py` | The web app (Streamlit) |
 | `giftcore.py` | The AI logic: understand → search catalog → recommend |
-| `gifts.csv` | The knowledge base: 125 gift ideas with tags, recipients, price ranges |
+| `gifts.csv` | The knowledge base: 446 gift ideas with tags, recipients, price ranges |
 | `build_catalog.py` | Edit gift ideas here, then run `python build_catalog.py` to rebuild `gifts.csv` |
 | `requirements.txt` | Packages Streamlit Cloud installs |
 
@@ -41,7 +41,7 @@ Describe a person in plain words → GiftWise understands the details, searches 
 ## How it works (for your slides / Q&A)
 
 1. **Understand.** The AI turns a messy description into a profile: who, occasion, interests, budget, what they already own.
-2. **Retrieve (RAG).** The app searches its own catalog and filters by budget and recipient. This is the grounding step.
+2. **Retrieve (RAG).** The app searches its own catalog, keeps only strong matches, and removes anything whose price range goes over the budget. This is the grounding step.
 3. **Recommend.** The AI may only pick from those catalog items and writes a personal reason for each. If it names anything not in the catalog, the code throws it out, so it can't invent products.
 4. **Safety net.** If the AI service is down, the app still shows keyword matches so the demo doesn't crash.
 
