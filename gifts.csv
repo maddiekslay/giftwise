@@ -1,126 +1,447 @@
-id,name,description,tags,recipients,gift_type,price_low,price_high
-G001,Fly-tying starter kit,"Vise, tools, and materials to tie custom flies at home in the off-season.","fly fishing, fishing, crafts, outdoors, hands-on, hobby, retirement","adult, senior, parent",practical,40,90
-G002,Guided fly fishing trip,Half-day guided trip on a new river with a local outfitter.,"fly fishing, fishing, outdoors, adventure, travel","adult, parent, partner",experience,150,400
-G003,Custom engraved fishing lure display box,"Shadow box to show off favorite lures or flies, engraved with a name or date.","fishing, fly fishing, home decor, personalized, retirement","adult, senior, parent",sentimental,35,80
-G004,River map art print of their favorite fishing spot,Minimalist print of a specific river or lake they love.,"fishing, outdoors, maps, home decor, personalized, art","adult, senior, parent, friend",sentimental,30,90
-G005,Waterproof fishing log journal,"Rite-in-the-rain journal to record catches, flies used, and conditions.","fishing, fly fishing, journaling, outdoors","adult, senior, parent",practical,15,30
-G006,Hiking daypack,Lightweight 20L pack with hydration sleeve for day hikes.,"hiking, outdoors, fitness, travel","adult, teen, friend, partner",practical,50,130
-G007,National Parks annual pass,Year of entry to US national parks and federal recreation lands.,"hiking, outdoors, travel, camping, nature, adventure, retirement","adult, senior, parent, partner",experience,80,80
-G008,Camping hammock with straps,Packable nylon hammock that sets up between two trees in minutes.,"camping, hiking, outdoors, relaxing","adult, teen, friend",fun,25,70
-G009,Portable camp coffee kit,"Hand grinder, pour-over cone, and insulated mug for coffee at the campsite.","camping, coffee, outdoors, hiking","adult, friend, partner",practical,40,100
-G010,Bird feeder camera,Smart feeder that photographs and identifies visiting birds.,"birdwatching, nature, technology, gardening, retirement","senior, parent, adult",fun,120,250
-G011,Binoculars for birdwatching,"8x42 binoculars, light enough to carry on walks.","birdwatching, nature, hiking, outdoors, retirement","senior, parent, adult",practical,80,250
-G012,Stargazing telescope (beginner),Tabletop reflector telescope for moon and planet viewing.,"astronomy, science, nature, learning","adult, teen, kid, senior",fun,90,250
-G013,Cast iron Dutch oven,"Enameled cast iron pot for braises, bread, and soups.","cooking, baking, kitchen, home","adult, parent, partner, friend",practical,60,350
-G014,Homemade pasta making class,Hands-on class making fresh pasta from scratch.,"cooking, food, italian, learning, date night","adult, partner, friend",experience,70,150
-G015,Hot sauce making kit,"Peppers, vinegars, and bottles to make custom hot sauces.","cooking, spicy food, diy, food","adult, friend, coworker",fun,25,50
-G016,Monthly coffee subscription,Freshly roasted single-origin beans delivered for 3 months.,"coffee, food, consumable","adult, coworker, friend, parent",consumable,45,120
-G017,Gourmet olive oil tasting set,Small bottles of olive oils and vinegars from different regions.,"cooking, food, foodie, entertaining","adult, parent, coworker",consumable,30,70
-G018,Personalized cutting board,Engraved hardwood board with a family name or recipe.,"cooking, kitchen, personalized, home, wedding","adult, parent, partner",sentimental,35,90
-G019,Handwritten family recipe tea towel,Tea towel printed with a loved one's handwritten recipe.,"cooking, family, personalized, memorial, baking","parent, senior, adult",sentimental,25,45
-G020,Sourdough starter kit,"Live starter, banneton basket, and lame for bread baking.","baking, cooking, bread, hobby, diy","adult, friend, parent",practical,30,70
-G021,Instant-read meat thermometer,Fast digital thermometer for grilling and roasting.,"grilling, cooking, bbq, kitchen","adult, parent, coworker",practical,20,100
-G022,Smoker wood chip sampler,"Hickory, apple, cherry, and mesquite chips for the grill.","grilling, bbq, smoking meat, cooking","adult, parent, friend",consumable,20,40
-G023,Cookbook from their favorite cuisine,Highly rated cookbook focused on a cuisine they love.,"cooking, books, food, travel, culture","adult, friend, parent",practical,20,45
-G024,Spice blend gift set,Collection of global spice blends with recipe cards.,"cooking, food, spicy food, kitchen","adult, coworker, friend",consumable,25,60
-G025,Whiskey tasting set with glasses,"Two tasting glasses, stones, and a tasting journal.","whiskey, bourbon, drinks, entertaining","adult, parent, partner",fun,30,80
-G026,Local brewery or winery tour,Guided tour with tastings at a nearby brewery or vineyard.,"beer, wine, drinks, date night, local","adult, partner, friend",experience,30,120
-G027,Home cocktail kit,"Shaker, jigger, strainer, and recipe cards for classic cocktails.","cocktails, drinks, entertaining, hosting","adult, friend, partner",practical,30,80
-G028,Wine aerator and preserver set,Aerating pourer plus vacuum stoppers to keep wine fresh.,"wine, drinks, entertaining","adult, parent, coworker",practical,20,50
-G029,Loose-leaf tea sampler,"Assortment of green, black, oolong, and herbal teas.","tea, relaxing, consumable, self-care","adult, senior, coworker, friend",consumable,20,50
-G030,Non-alcoholic craft spirits set,Zero-proof spirits and mixers for alcohol-free cocktails.,"sober, health, drinks, entertaining, wellness","adult, friend",consumable,35,80
-G031,Noise-cancelling wireless earbuds,Compact earbuds with active noise cancellation.,"music, technology, travel, commuting, work from home, fitness","adult, teen, partner",practical,80,280
-G032,Smart tracker tags,"Bluetooth trackers for keys, wallets, and luggage.","technology, travel, organization, forgetful","adult, senior, parent, coworker",practical,25,100
-G033,Digital photo frame (Wi-Fi),Frame family can send photos to from their phones.,"family, photos, technology, grandparents, long distance","senior, parent",sentimental,80,200
-G034,E-reader,Glare-free e-ink reader that holds thousands of books.,"reading, books, travel, technology","adult, senior, teen, parent",practical,100,250
-G035,Portable power bank,High-capacity charger for phones and tablets on the go.,"technology, travel, commuting, phones","adult, teen, coworker",practical,25,70
-G036,Mechanical keyboard,Tactile mechanical keyboard for typing or gaming.,"technology, gaming, computers, work from home, programming","adult, teen",practical,60,200
-G037,Instant print camera,Camera that prints small photos on the spot.,"photography, parties, memories, fun, art","teen, adult, friend",fun,60,150
-G038,Smart garden indoor herb kit,Self-watering indoor garden with grow light.,"gardening, cooking, plants, apartment, technology","adult, parent, friend",practical,80,200
-G039,Retro handheld game console,Handheld preloaded with classic-style games.,"gaming, nostalgia, retro, video games","adult, teen, friend",fun,50,120
-G040,Book subscription box,Curated book in their favorite genre each month.,"reading, books, mystery, fiction, romance","adult, friend, teen",consumable,20,60
-G041,Online masterclass subscription,A year of video classes from experts in many fields.,"learning, creativity, cooking, writing, self-improvement","adult, teen",experience,120,180
-G042,Language learning course,Premium subscription for a language they want to learn.,"learning, languages, travel, self-improvement","adult, teen, senior",experience,60,150
-G043,Personalized storybook for kids,Picture book where the child is the main character.,"reading, personalized, kids, books",kid,sentimental,30,50
-G044,Book embosser with their name,Embosser that marks 'From the library of...' on book pages.,"reading, books, personalized, library","adult, senior, teen",sentimental,30,60
-G045,Puzzle book and pen set,"Crosswords, logic puzzles, and a nice pen.","puzzles, brain games, crosswords, retirement","senior, adult, parent",fun,15,35
-G046,1000-piece jigsaw puzzle (art print),Puzzle featuring a famous painting or scenic photo.,"puzzles, art, relaxing, family, retirement","adult, senior, parent",fun,20,40
-G047,Cooperative board game,Team-based strategy game for 2-4 players.,"board games, family, game night, strategy","adult, teen, friend, partner",fun,25,60
-G048,Party card game,"Fast, laugh-out-loud card game for groups.","games, parties, friends, game night","teen, adult, friend, coworker",fun,15,30
-G049,Learn-to-paint watercolor kit,"Paints, brushes, paper, and a beginner guide.","painting, art, creativity, crafts, relaxing, retirement","adult, teen, senior",practical,30,70
-G050,Pottery wheel class,One-night or multi-week intro to wheel throwing.,"pottery, art, crafts, creativity, date night","adult, partner, friend",experience,60,250
-G051,Knitting starter kit,"Yarn, needles, and patterns for a first scarf or hat.","knitting, crafts, diy, relaxing","adult, teen, senior",practical,25,60
-G052,Model ship or plane kit,Detailed scale model to build and display.,"model building, crafts, history, hands-on, retirement","adult, senior, teen",fun,30,120
-G053,Lego set for adults,"Display-worthy building set (architecture, botanicals, etc.).","lego, building, hands-on, design, relaxing","adult, teen, partner",fun,40,200
-G054,Chess set (wood) with clock,Weighted wooden chess set plus a game clock.,"chess, strategy, board games, learning","adult, teen, senior",fun,50,150
-G055,Embroidery kit,Pre-printed hoop pattern with threads and needles.,"embroidery, crafts, relaxing, diy","adult, teen",practical,20,40
-G056,Calligraphy starter set,"Pens, ink, and practice pads for hand lettering.","calligraphy, art, writing, crafts, journaling","adult, teen",practical,20,50
-G057,Vinyl record of their favorite album,A new pressing of an album that means something to them.,"music, vinyl, records, nostalgia","adult, partner, friend, parent",sentimental,25,50
-G058,Bluetooth record player,Turntable with built-in speakers and Bluetooth out.,"music, vinyl, records, retro, home","adult, teen, partner",fun,60,200
-G059,Concert or show tickets,"Tickets to see a favorite artist, band, or musical.","music, concerts, theater, date night, nights out","adult, teen, partner, friend",experience,50,300
-G060,Ukulele beginner bundle,"Ukulele, tuner, and online lessons.","music, learning, instruments, hobby","teen, adult, kid",fun,50,120
-G061,Custom song lyric print,Print of the lyrics to 'their song' with names and date.,"music, love, anniversary, personalized, home decor",partner,sentimental,30,80
-G062,Yoga mat and block set,Non-slip mat with blocks and strap.,"yoga, fitness, wellness, self-care, stretching","adult, teen, friend",practical,40,120
-G063,Massage gun,Percussive massager for sore muscles.,"fitness, running, recovery, gym, self-care","adult, parent, partner",practical,60,200
-G064,Spa day gift card,Massage or facial at a local spa.,"self-care, relaxing, pampering, wellness, new mom","adult, parent, partner, friend",experience,80,250
-G065,Weighted blanket,Calming blanket for better sleep and relaxing.,"sleep, relaxing, self-care, home, stress","adult, teen, partner",practical,50,150
-G066,Running belt and reflective gear,Phone belt plus reflective vest and clip lights.,"running, fitness, safety, outdoors","adult, teen",practical,25,60
-G067,Smart water bottle,Bottle that tracks intake and glows reminders.,"fitness, health, hydration, technology, work","adult, coworker",practical,40,80
-G068,Fitness class pack,"Pack of classes at a local cycling, barre, or climbing studio.","fitness, gym, climbing, cycling, experience","adult, friend, partner",experience,60,200
-G069,Aromatherapy diffuser with oils,Ultrasonic diffuser and essential oil sampler.,"relaxing, self-care, home, sleep, wellness","adult, coworker, friend, parent",practical,25,60
-G070,Meditation app annual subscription,A year of guided meditation and sleep stories.,"meditation, mental health, sleep, wellness, stress","adult, teen",experience,50,70
-G071,Golf lesson package,Lessons with a local golf pro.,"golf, sports, learning, retirement","adult, parent, senior",experience,100,300
-G072,Personalized golf balls,A dozen premium golf balls printed with initials.,"golf, sports, personalized, fathers day, retirement","adult, parent, senior, coworker",fun,30,60
-G073,Pickleball paddle set,"Two paddles, balls, and a carry bag.","pickleball, sports, fitness, retirement, social","adult, senior, parent, friend",fun,40,120
-G074,Plush robe and slippers,Cozy matching robe and slipper set.,"relaxing, self-care, home, cozy, pampering","adult, parent, partner, senior",practical,40,120
-G075,Scented candle set,Trio of soy candles in seasonal scents.,"home, relaxing, cozy, decor","adult, coworker, friend, parent",consumable,20,60
-G076,Houseplant with ceramic pot,Easy-care plant like a pothos or snake plant.,"plants, gardening, home decor, apartment, new home","adult, coworker, friend",practical,25,70
-G077,Custom star map print,Map of the night sky from a special date and place.,"personalized, anniversary, love, astronomy, home decor, birth","partner, parent, friend",sentimental,35,90
-G078,Custom pet portrait,Illustrated or painted portrait of their pet.,"pets, dogs, cats, art, personalized, home decor","adult, friend, partner, parent",sentimental,40,150
-G079,Dog adventure kit,"Hands-free leash, collapsible bowl, and treat pouch.","pets, dogs, hiking, outdoors","adult, friend",practical,30,70
-G080,Cat window perch and toy set,Suction window bed plus interactive toys.,"pets, cats, home","adult, friend",fun,25,60
-G081,Leather weekender bag,Carry-on size duffel for weekend trips.,"travel, fashion, style, luxury","adult, partner, parent",luxury,120,400
-G082,Travel organizer set,"Packing cubes, toiletry bag, and passport wallet.","travel, organization, adventure","adult, teen, partner, friend",practical,30,80
-G083,Scratch-off travel map,World map to scratch off places they've visited.,"travel, adventure, maps, home decor","adult, teen, partner, friend",fun,20,40
-G084,Engraved watch,Classic watch engraved with a date or message.,"fashion, style, personalized, milestone, graduation, retirement","adult, partner, parent",luxury,120,500
-G085,Birthstone necklace,Dainty pendant with their birthstone.,"jewelry, fashion, personalized, birthday","partner, parent, friend, teen",sentimental,40,200
-G086,Cashmere scarf,"Soft, warm scarf in a classic neutral color.","fashion, style, cozy, winter, luxury","adult, parent, partner",luxury,80,200
-G087,Monogrammed leather wallet,Slim wallet with embossed initials.,"fashion, personalized, everyday carry, graduation","adult, partner, parent",practical,40,120
-G088,Desk organizer (wood),Wooden organizer with phone stand and pen holders.,"work, office, organization, work from home","adult, coworker",practical,25,60
-G089,Insulated travel mug,Leak-proof mug that keeps drinks hot for hours.,"coffee, tea, commuting, work, travel","adult, coworker, teen",practical,20,45
-G090,Nice pen and notebook set,Quality pen paired with a hardcover dotted notebook.,"writing, journaling, work, office, planning","adult, coworker, teen",practical,25,70
-G091,Guided journal,"Prompted journal for gratitude, reflection, or memories.","journaling, writing, self-care, mental health, reflection","adult, teen, friend",practical,15,35
-G092,Grandparent memory journal,Prompted book for grandparents to write their life stories.,"family, memories, grandparents, storytelling, legacy","senior, parent",sentimental,20,40
-G093,Recorded life story interview service,Weekly email prompts turned into a printed memoir book.,"family, memories, storytelling, legacy, grandparents, retirement","senior, parent",sentimental,80,120
-G094,Custom photo book,Printed album of shared photos and memories.,"photos, memories, family, love, anniversary, friendship","partner, parent, friend, senior",sentimental,30,100
-G095,Framed family tree print,Illustrated family tree with names.,"family, history, genealogy, personalized, home decor","senior, parent",sentimental,40,120
-G096,DNA ancestry test kit,Saliva test that reveals ancestry and relatives.,"genealogy, family, history, science","adult, senior, parent",fun,60,120
-G097,Open-when letters bundle,Set of sealed letters to open at certain moments.,"love, long distance, friendship, personalized, diy","partner, friend",sentimental,10,30
-G098,Date night jar or card deck,Deck of date ideas to draw from all year.,"date night, love, couples, anniversary, fun",partner,fun,15,35
-G099,Couples cooking class,Evening class cooking a full meal together.,"date night, cooking, couples, anniversary, food",partner,experience,100,250
-G100,Hot air balloon ride,Sunrise balloon flight with a celebration toast.,"adventure, bucket list, anniversary, milestone, experience","partner, parent, adult",experience,200,400
-G101,Weekend getaway gift card,Gift card toward a cabin or B&B stay.,"travel, relaxing, couples, adventure, nature","partner, parent",experience,150,500
-G102,STEM robot building kit,Build-and-code robot for beginners.,"science, robots, coding, stem, building, technology","kid, teen",fun,40,120
-G103,Art supply caddy,"Markers, colored pencils, sketchbooks in a carry case.","art, drawing, creativity, crafts","kid, teen",fun,25,60
-G104,Kids science experiment kit,Safe chemistry and slime experiments with guide.,"science, stem, experiments, learning",kid,fun,25,50
-G105,Kids camping tent (indoor/outdoor),Pop-up play tent for backyard or living room.,"outdoors, camping, imagination, play",kid,fun,30,70
-G106,Scooter or balance bike,Starter ride for active younger kids.,"outdoors, active, sports, play",kid,fun,40,120
-G107,Magnetic tiles set,Open-ended building tiles for creative play.,"building, stem, creativity, play",kid,fun,40,100
-G108,Room LED light strip,App-controlled color lights for a bedroom.,"room decor, technology, aesthetic, gaming",teen,fun,20,50
-G109,Teen skincare starter set,"Gentle cleanser, moisturizer, and SPF.","skincare, self-care, beauty",teen,consumable,25,60
-G110,Driving lessons package,Lessons with a certified driving instructor.,"driving, learning, milestone, independence",teen,experience,150,400
-G111,Gourmet chocolate bar sampler,Assorted bars from craft chocolate makers.,"chocolate, sweets, food, consumable","coworker, friend, adult, any",consumable,15,40
-G112,Desk succulent trio,Three low-maintenance succulents in mini pots.,"plants, office, desk, decor","coworker, friend",practical,15,35
-G113,Funny coffee mug,Witty mug matched to their job or inside joke.,"coffee, humor, office, work","coworker, friend",fun,12,25
-G114,Phone stand and cable organizer,Clean desk setup accessories.,"technology, office, organization, work from home","coworker, adult",practical,15,35
-G115,Lip balm and hand cream set,Small luxury set for dry winter skin.,"self-care, winter, beauty, consumable","coworker, friend, any",consumable,12,30
-G116,Gift card to a local coffee shop,Gift card to a neighborhood café.,"coffee, local, consumable, work","coworker, friend, teen, any",consumable,10,50
-G117,Cozy socks bundle,"Three pairs of soft, patterned socks.","cozy, winter, home, humor","any, coworker, friend, teen",practical,15,30
-G118,Mini puzzle game (brain teaser),Metal or wooden puzzle to solve at the desk.,"puzzles, brain games, office, fun","coworker, teen, adult",fun,10,25
-G119,Retirement bucket list journal,Journal for planning adventures and goals in retirement.,"retirement, travel, planning, journaling, milestone","senior, parent, adult",sentimental,15,35
-G120,Graduation keepsake box,"Engraved box for diplomas, photos, and mementos.","graduation, milestone, memories, personalized","teen, adult",sentimental,30,80
-G121,New home address sign,Custom house-number or family name sign.,"new home, home decor, personalized, housewarming","adult, parent, friend",sentimental,40,120
-G122,New parent meal delivery credit,Credit for ready-made meals during the newborn weeks.,"new baby, new parents, food, practical help","adult, friend, parent",consumable,50,150
-G123,Baby milestone blanket,Blanket with months marked for monthly photos.,"new baby, photos, memories, baby shower","parent, adult",sentimental,30,60
-G124,Sympathy care package,"Tea, candle, and a comforting book.","sympathy, grief, comfort, self-care","any, adult, friend, coworker",sentimental,30,70
-G125,Get-well comfort kit,"Soft blanket, puzzle book, tea, and lip balm.","get well, recovery, comfort, hospital","any, adult, senior, friend",practical,30,70
+id,name,description,tags,recipients,gift_type,price_low,price_high,flexible
+G001,Fly-tying starter kit,"Vise, tools, and materials to tie custom flies at home in the off-season.","fly fishing, fishing, crafts, outdoors, hands-on, hobby, retirement","adult, senior, parent",practical,40,60,no
+G002,Guided fly fishing trip,Half-day guided trip on a new river with a local outfitter.,"fly fishing, fishing, outdoors, adventure, travel","adult, parent, partner",experience,150,225,no
+G003,Custom engraved fishing lure display box,"Shadow box to show off favorite lures or flies, engraved with a name or date.","fishing, fly fishing, home decor, personalized, retirement","adult, senior, parent",sentimental,35,55,no
+G004,River map art print of their favorite fishing spot,Minimalist print of a specific river or lake they love.,"fishing, outdoors, maps, home decor, personalized, art","adult, senior, parent, friend",sentimental,30,45,no
+G005,Waterproof fishing log journal,"Rite-in-the-rain journal to record catches, flies used, and conditions.","fishing, fly fishing, journaling, outdoors","adult, senior, parent",practical,15,25,no
+G006,Hiking daypack,Lightweight 20L pack with hydration sleeve for day hikes.,"hiking, outdoors, fitness, travel","adult, teen, friend, partner",practical,50,75,no
+G007,National Parks annual pass,Year of entry to US national parks and federal recreation lands.,"hiking, outdoors, travel, camping, nature, adventure, retirement","adult, senior, parent, partner",experience,80,80,no
+G008,Camping hammock with straps,Packable nylon hammock that sets up between two trees in minutes.,"camping, hiking, outdoors, relaxing","adult, teen, friend",fun,25,40,no
+G009,Portable camp coffee kit,"Hand grinder, pour-over cone, and insulated mug for coffee at the campsite.","camping, coffee, outdoors, hiking","adult, friend, partner",practical,40,60,no
+G010,Bird feeder camera,Smart feeder that photographs and identifies visiting birds.,"birdwatching, nature, technology, gardening, retirement","senior, parent, adult",fun,120,180,no
+G011,Binoculars for birdwatching,"8x42 binoculars, light enough to carry on walks.","birdwatching, nature, hiking, outdoors, retirement","senior, parent, adult",practical,80,120,no
+G012,Stargazing telescope (beginner),Tabletop reflector telescope for moon and planet viewing.,"astronomy, science, nature, learning","adult, teen, kid, senior",fun,90,135,no
+G013,Cast iron Dutch oven,"Enameled cast iron pot for braises, bread, and soups.","cooking, baking, kitchen, home","adult, parent, partner, friend",practical,60,90,no
+G014,Homemade pasta making class,Hands-on class making fresh pasta from scratch.,"cooking, food, italian, learning, date night","adult, partner, friend",experience,70,105,no
+G015,Hot sauce making kit,"Peppers, vinegars, and bottles to make custom hot sauces.","cooking, spicy food, diy, food","adult, friend, coworker",fun,25,40,no
+G016,Monthly coffee subscription,Freshly roasted single-origin beans delivered for 3 months.,"coffee, food, consumable","adult, coworker, friend, parent",consumable,45,70,no
+G017,Gourmet olive oil tasting set,Small bottles of olive oils and vinegars from different regions.,"cooking, food, foodie, entertaining","adult, parent, coworker",consumable,30,45,no
+G018,Personalized cutting board,Engraved hardwood board with a family name or recipe.,"cooking, kitchen, personalized, home, wedding","adult, parent, partner",sentimental,35,55,no
+G019,Handwritten family recipe tea towel,Tea towel printed with a loved one's handwritten recipe.,"cooking, family, personalized, memorial, baking","parent, senior, adult",sentimental,25,40,no
+G020,Sourdough starter kit,"Live starter, banneton basket, and lame for bread baking.","baking, cooking, bread, hobby, diy","adult, friend, parent",practical,30,45,no
+G021,Instant-read meat thermometer,Fast digital thermometer for grilling and roasting.,"grilling, cooking, bbq, kitchen","adult, parent, coworker",practical,20,30,no
+G022,Smoker wood chip sampler,"Hickory, apple, cherry, and mesquite chips for the grill.","grilling, bbq, smoking meat, cooking","adult, parent, friend",consumable,20,30,no
+G023,Cookbook from their favorite cuisine,Highly rated cookbook focused on a cuisine they love.,"cooking, books, food, travel, culture","adult, friend, parent",practical,20,30,no
+G024,Spice blend gift set,Collection of global spice blends with recipe cards.,"cooking, food, spicy food, kitchen","adult, coworker, friend",consumable,25,40,no
+G025,Whiskey tasting set with glasses,"Two tasting glasses, stones, and a tasting journal.","whiskey, bourbon, drinks, entertaining","adult, parent, partner",fun,30,45,no
+G026,Local brewery or winery tour,Guided tour with tastings at a nearby brewery or vineyard.,"beer, wine, drinks, date night, local","adult, partner, friend",experience,30,45,no
+G027,Home cocktail kit,"Shaker, jigger, strainer, and recipe cards for classic cocktails.","cocktails, drinks, entertaining, hosting","adult, friend, partner",practical,30,45,no
+G028,Wine aerator and preserver set,Aerating pourer plus vacuum stoppers to keep wine fresh.,"wine, drinks, entertaining","adult, parent, coworker",practical,20,30,no
+G029,Loose-leaf tea sampler,"Assortment of green, black, oolong, and herbal teas.","tea, relaxing, consumable, self-care","adult, senior, coworker, friend",consumable,20,30,no
+G030,Non-alcoholic craft spirits set,Zero-proof spirits and mixers for alcohol-free cocktails.,"sober, health, drinks, entertaining, wellness","adult, friend",consumable,35,55,no
+G031,Noise-cancelling wireless earbuds,Compact earbuds with active noise cancellation.,"music, technology, travel, commuting, work from home, fitness","adult, teen, partner",practical,80,120,no
+G032,Smart tracker tags,"Bluetooth trackers for keys, wallets, and luggage.","technology, travel, organization, forgetful","adult, senior, parent, coworker",practical,25,40,no
+G033,Digital photo frame (Wi-Fi),Frame family can send photos to from their phones.,"family, photos, technology, grandparents, long distance","senior, parent",sentimental,80,120,no
+G034,E-reader,Glare-free e-ink reader that holds thousands of books.,"reading, books, travel, technology","adult, senior, teen, parent",practical,100,150,no
+G035,Portable power bank,High-capacity charger for phones and tablets on the go.,"technology, travel, commuting, phones","adult, teen, coworker",practical,25,40,no
+G036,Mechanical keyboard,Tactile mechanical keyboard for typing or gaming.,"technology, gaming, computers, work from home, programming","adult, teen",practical,60,90,no
+G037,Instant print camera,Camera that prints small photos on the spot.,"photography, parties, memories, fun, art","teen, adult, friend",fun,60,90,no
+G038,Smart garden indoor herb kit,Self-watering indoor garden with grow light.,"gardening, cooking, plants, apartment, technology","adult, parent, friend",practical,80,120,no
+G039,Retro handheld game console,Handheld preloaded with classic-style games.,"gaming, nostalgia, retro, video games","adult, teen, friend",fun,50,75,no
+G040,Book subscription box,Curated book in their favorite genre each month.,"reading, books, mystery, fiction, romance","adult, friend, teen",consumable,20,30,no
+G041,Online masterclass subscription,A year of video classes from experts in many fields.,"learning, creativity, cooking, writing, self-improvement","adult, teen",experience,120,180,no
+G042,Language learning course,Premium subscription for a language they want to learn.,"learning, languages, travel, self-improvement","adult, teen, senior",experience,60,90,no
+G043,Personalized storybook for kids,Picture book where the child is the main character.,"reading, personalized, kids, books",kid,sentimental,30,45,no
+G044,Book embosser with their name,Embosser that marks 'From the library of...' on book pages.,"reading, books, personalized, library","adult, senior, teen",sentimental,30,45,no
+G045,Puzzle book and pen set,"Crosswords, logic puzzles, and a nice pen.","puzzles, brain games, crosswords, retirement","senior, adult, parent",fun,15,25,no
+G046,1000-piece jigsaw puzzle (art print),Puzzle featuring a famous painting or scenic photo.,"puzzles, art, relaxing, family, retirement","adult, senior, parent",fun,20,30,no
+G047,Cooperative board game,Team-based strategy game for 2-4 players.,"board games, family, game night, strategy","adult, teen, friend, partner",fun,25,40,no
+G048,Party card game,"Fast, laugh-out-loud card game for groups.","games, parties, friends, game night","teen, adult, friend, coworker",fun,15,25,no
+G049,Learn-to-paint watercolor kit,"Paints, brushes, paper, and a beginner guide.","painting, art, creativity, crafts, relaxing, retirement","adult, teen, senior",practical,30,45,no
+G050,Pottery wheel class,One-night or multi-week intro to wheel throwing.,"pottery, art, crafts, creativity, date night","adult, partner, friend",experience,60,90,no
+G051,Knitting starter kit,"Yarn, needles, and patterns for a first scarf or hat.","knitting, crafts, diy, relaxing","adult, teen, senior",practical,25,40,no
+G052,Model ship or plane kit,Detailed scale model to build and display.,"model building, crafts, history, hands-on, retirement","adult, senior, teen",fun,30,45,no
+G053,Lego set for adults,"Display-worthy building set (architecture, botanicals, etc.).","lego, building, hands-on, design, relaxing","adult, teen, partner",fun,40,60,no
+G054,Chess set (wood) with clock,Weighted wooden chess set plus a game clock.,"chess, strategy, board games, learning","adult, teen, senior",fun,50,75,no
+G055,Embroidery kit,Pre-printed hoop pattern with threads and needles.,"embroidery, crafts, relaxing, diy","adult, teen",practical,20,30,no
+G056,Calligraphy starter set,"Pens, ink, and practice pads for hand lettering.","calligraphy, art, writing, crafts, journaling","adult, teen",practical,20,30,no
+G057,Vinyl record of their favorite album,A new pressing of an album that means something to them.,"music, vinyl, records, nostalgia","adult, partner, friend, parent",sentimental,25,40,no
+G058,Bluetooth record player,Turntable with built-in speakers and Bluetooth out.,"music, vinyl, records, retro, home","adult, teen, partner",fun,60,90,no
+G059,Concert or show tickets,"Tickets to see a favorite artist, band, or musical.","music, concerts, theater, date night, nights out","adult, teen, partner, friend",experience,50,75,no
+G060,Ukulele beginner bundle,"Ukulele, tuner, and online lessons.","music, learning, instruments, hobby","teen, adult, kid",fun,50,75,no
+G061,Custom song lyric print,Print of the lyrics to 'their song' with names and date.,"music, love, anniversary, personalized, home decor",partner,sentimental,30,45,no
+G062,Yoga mat and block set,Non-slip mat with blocks and strap.,"yoga, fitness, wellness, self-care, stretching","adult, teen, friend",practical,40,60,no
+G063,Massage gun,Percussive massager for sore muscles.,"fitness, running, recovery, gym, self-care","adult, parent, partner",practical,60,90,no
+G064,Spa day gift card,Massage or facial at a local spa.,"self-care, relaxing, pampering, wellness, new mom","adult, parent, partner, friend",experience,80,250,yes
+G065,Weighted blanket,Calming blanket for better sleep and relaxing.,"sleep, relaxing, self-care, home, stress","adult, teen, partner",practical,50,75,no
+G066,Running belt and reflective gear,Phone belt plus reflective vest and clip lights.,"running, fitness, safety, outdoors","adult, teen",practical,25,40,no
+G067,Smart water bottle,Bottle that tracks intake and glows reminders.,"fitness, health, hydration, technology, work","adult, coworker",practical,40,60,no
+G068,Fitness class pack,"Pack of classes at a local cycling, barre, or climbing studio.","fitness, gym, climbing, cycling, experience","adult, friend, partner",experience,60,90,no
+G069,Aromatherapy diffuser with oils,Ultrasonic diffuser and essential oil sampler.,"relaxing, self-care, home, sleep, wellness","adult, coworker, friend, parent",practical,25,40,no
+G070,Meditation app annual subscription,A year of guided meditation and sleep stories.,"meditation, mental health, sleep, wellness, stress","adult, teen",experience,50,70,no
+G071,Golf lesson package,Lessons with a local golf pro.,"golf, sports, learning, retirement","adult, parent, senior",experience,100,150,no
+G072,Personalized golf balls,A dozen premium golf balls printed with initials.,"golf, sports, personalized, fathers day, retirement","adult, parent, senior, coworker",fun,30,45,no
+G073,Pickleball paddle set,"Two paddles, balls, and a carry bag.","pickleball, sports, fitness, retirement, social","adult, senior, parent, friend",fun,40,60,no
+G074,Plush robe and slippers,Cozy matching robe and slipper set.,"relaxing, self-care, home, cozy, pampering","adult, parent, partner, senior",practical,40,60,no
+G075,Scented candle set,Trio of soy candles in seasonal scents.,"home, relaxing, cozy, decor","adult, coworker, friend, parent",consumable,20,30,no
+G076,Houseplant with ceramic pot,Easy-care plant like a pothos or snake plant.,"plants, gardening, home decor, apartment, new home","adult, coworker, friend",practical,25,40,no
+G077,Custom star map print,Map of the night sky from a special date and place.,"personalized, anniversary, love, astronomy, home decor, birth","partner, parent, friend",sentimental,35,55,no
+G078,Custom pet portrait,Illustrated or painted portrait of their pet.,"pets, dogs, cats, art, personalized, home decor","adult, friend, partner, parent",sentimental,40,60,no
+G079,Dog adventure kit,"Hands-free leash, collapsible bowl, and treat pouch.","pets, dogs, hiking, outdoors","adult, friend",practical,30,45,no
+G080,Cat window perch and toy set,Suction window bed plus interactive toys.,"pets, cats, home","adult, friend",fun,25,40,no
+G081,Leather weekender bag,Carry-on size duffel for weekend trips.,"travel, fashion, style, luxury","adult, partner, parent",luxury,120,180,no
+G082,Travel organizer set,"Packing cubes, toiletry bag, and passport wallet.","travel, organization, adventure","adult, teen, partner, friend",practical,30,45,no
+G083,Scratch-off travel map,World map to scratch off places they've visited.,"travel, adventure, maps, home decor","adult, teen, partner, friend",fun,20,30,no
+G084,Engraved watch,Classic watch engraved with a date or message.,"fashion, style, personalized, milestone, graduation, retirement","adult, partner, parent",luxury,120,180,no
+G085,Birthstone necklace,Dainty pendant with their birthstone.,"jewelry, fashion, personalized, birthday","partner, parent, friend, teen",sentimental,40,60,no
+G086,Cashmere scarf,"Soft, warm scarf in a classic neutral color.","fashion, style, cozy, winter, luxury","adult, parent, partner",luxury,80,120,no
+G087,Monogrammed leather wallet,Slim wallet with embossed initials.,"fashion, personalized, everyday carry, graduation","adult, partner, parent",practical,40,60,no
+G088,Desk organizer (wood),Wooden organizer with phone stand and pen holders.,"work, office, organization, work from home","adult, coworker",practical,25,40,no
+G089,Insulated travel mug,Leak-proof mug that keeps drinks hot for hours.,"coffee, tea, commuting, work, travel","adult, coworker, teen",practical,20,30,no
+G090,Nice pen and notebook set,Quality pen paired with a hardcover dotted notebook.,"writing, journaling, work, office, planning","adult, coworker, teen",practical,25,40,no
+G091,Guided journal,"Prompted journal for gratitude, reflection, or memories.","journaling, writing, self-care, mental health, reflection","adult, teen, friend",practical,15,25,no
+G092,Grandparent memory journal,Prompted book for grandparents to write their life stories.,"family, memories, grandparents, storytelling, legacy","senior, parent",sentimental,20,30,no
+G093,Recorded life story interview service,Weekly email prompts turned into a printed memoir book.,"family, memories, storytelling, legacy, grandparents, retirement","senior, parent",sentimental,80,120,no
+G094,Custom photo book,Printed album of shared photos and memories.,"photos, memories, family, love, anniversary, friendship","partner, parent, friend, senior",sentimental,30,45,no
+G095,Framed family tree print,Illustrated family tree with names.,"family, history, genealogy, personalized, home decor","senior, parent",sentimental,40,60,no
+G096,DNA ancestry test kit,Saliva test that reveals ancestry and relatives.,"genealogy, family, history, science","adult, senior, parent",fun,60,90,no
+G097,Open-when letters bundle,Set of sealed letters to open at certain moments.,"love, long distance, friendship, personalized, diy","partner, friend",sentimental,10,15,no
+G098,Date night jar or card deck,Deck of date ideas to draw from all year.,"date night, love, couples, anniversary, fun",partner,fun,15,25,no
+G099,Couples cooking class,Evening class cooking a full meal together.,"date night, cooking, couples, anniversary, food",partner,experience,100,150,no
+G100,Hot air balloon ride,Sunrise balloon flight with a celebration toast.,"adventure, bucket list, anniversary, milestone, experience","partner, parent, adult",experience,200,300,no
+G101,Weekend getaway gift card,Gift card toward a cabin or B&B stay.,"travel, relaxing, couples, adventure, nature","partner, parent",experience,150,500,yes
+G102,STEM robot building kit,Build-and-code robot for beginners.,"science, robots, coding, stem, building, technology","kid, teen",fun,40,60,no
+G103,Art supply caddy,"Markers, colored pencils, sketchbooks in a carry case.","art, drawing, creativity, crafts","kid, teen",fun,25,40,no
+G104,Kids science experiment kit,Safe chemistry and slime experiments with guide.,"science, stem, experiments, learning",kid,fun,25,40,no
+G105,Kids camping tent (indoor/outdoor),Pop-up play tent for backyard or living room.,"outdoors, camping, imagination, play",kid,fun,30,45,no
+G106,Scooter or balance bike,Starter ride for active younger kids.,"outdoors, active, sports, play",kid,fun,40,60,no
+G107,Magnetic tiles set,Open-ended building tiles for creative play.,"building, stem, creativity, play",kid,fun,40,60,no
+G108,Room LED light strip,App-controlled color lights for a bedroom.,"room decor, technology, aesthetic, gaming",teen,fun,20,30,no
+G109,Teen skincare starter set,"Gentle cleanser, moisturizer, and SPF.","skincare, self-care, beauty",teen,consumable,25,40,no
+G110,Driving lessons package,Lessons with a certified driving instructor.,"driving, learning, milestone, independence",teen,experience,150,225,no
+G111,Gourmet chocolate bar sampler,Assorted bars from craft chocolate makers.,"chocolate, sweets, food, consumable","coworker, friend, adult, any",consumable,15,25,no
+G112,Desk succulent trio,Three low-maintenance succulents in mini pots.,"plants, office, desk, decor","coworker, friend",practical,15,25,no
+G113,Funny coffee mug,Witty mug matched to their job or inside joke.,"coffee, humor, office, work","coworker, friend",fun,12,20,no
+G114,Phone stand and cable organizer,Clean desk setup accessories.,"technology, office, organization, work from home","coworker, adult",practical,15,25,no
+G115,Lip balm and hand cream set,Small luxury set for dry winter skin.,"self-care, winter, beauty, consumable","coworker, friend, any",consumable,12,20,no
+G116,Gift card to a local coffee shop,Gift card to a neighborhood café.,"coffee, local, consumable, work","coworker, friend, teen, any",consumable,10,50,yes
+G117,Cozy socks bundle,"Three pairs of soft, patterned socks.","cozy, winter, home, humor","any, coworker, friend, teen",practical,15,25,no
+G118,Mini puzzle game (brain teaser),Metal or wooden puzzle to solve at the desk.,"puzzles, brain games, office, fun","coworker, teen, adult",fun,10,15,no
+G119,Retirement bucket list journal,Journal for planning adventures and goals in retirement.,"retirement, travel, planning, journaling, milestone","senior, parent, adult",sentimental,15,25,no
+G120,Graduation keepsake box,"Engraved box for diplomas, photos, and mementos.","graduation, milestone, memories, personalized","teen, adult",sentimental,30,45,no
+G121,New home address sign,Custom house-number or family name sign.,"new home, home decor, personalized, housewarming","adult, parent, friend",sentimental,40,60,no
+G122,New parent meal delivery credit,Credit for ready-made meals during the newborn weeks.,"new baby, new parents, food, practical help","adult, friend, parent",consumable,50,150,yes
+G123,Baby milestone blanket,Blanket with months marked for monthly photos.,"new baby, photos, memories, baby shower","parent, adult",sentimental,30,45,no
+G124,Sympathy care package,"Tea, candle, and a comforting book.","sympathy, grief, comfort, self-care","any, adult, friend, coworker",sentimental,30,45,no
+G125,Get-well comfort kit,"Soft blanket, puzzle book, tea, and lip balm.","get well, recovery, comfort, hospital","any, adult, senior, friend",practical,30,45,no
+G126,Chef's knife (8-inch),"A sharp, well-balanced knife that upgrades everyday cooking.","cooking, kitchen, chef, home cook","adult, parent, partner, friend",practical,50,75,no
+G127,Knife sharpening kit,Whetstone set with angle guide to keep kitchen knives sharp.,"cooking, kitchen, knives, hands-on","adult, parent, friend",practical,30,45,no
+G128,Mortar and pestle (granite),"Heavy granite mortar for curry pastes, pesto, and spices.","cooking, spices, kitchen, indian food, thai food","adult, friend, partner",practical,25,40,no
+G129,Pizza stone and peel set,Stone and wooden peel for crispy homemade pizza.,"cooking, pizza, baking, italian, kitchen","adult, parent, friend, partner",practical,35,55,no
+G130,Wok with lid,Carbon steel wok for stir-fries and high-heat cooking.,"cooking, asian food, stir fry, kitchen","adult, friend, partner",practical,35,55,no
+G131,Sushi making kit,"Bamboo mats, rice paddle, and guide for rolling sushi at home.","cooking, sushi, japanese food, date night, diy","adult, partner, friend",fun,20,30,no
+G132,Cheese making kit,Make mozzarella and ricotta at home in about an hour.,"cooking, cheese, diy, foodie","adult, friend, partner",fun,25,40,no
+G133,Fresh pasta roller attachment kit,"Hand-crank pasta machine for sheets, fettuccine, and spaghetti.","cooking, pasta, italian, kitchen","adult, partner, parent",practical,40,60,no
+G134,Recipe binder with tabbed dividers,Keepsake binder to organize family and favorite recipes.,"cooking, baking, family, organization, recipes","parent, adult, senior",sentimental,20,30,no
+G135,Herb keeper and salad spinner set,Keeps fresh herbs crisp longer and greens dry.,"cooking, kitchen, healthy eating, herbs","adult, coworker, friend",practical,25,40,no
+G136,Gourmet finishing salt collection,"Flaky, smoked, and flavored salts in a gift tin.","cooking, foodie, spices, kitchen","adult, coworker, client, friend",consumable,20,30,no
+G137,Truffle oil and truffle salt set,"A small luxury for pasta, fries, and popcorn.","cooking, foodie, luxury food, italian","adult, partner, client",consumable,25,40,no
+G138,Cooking class gift card,Gift card toward a local hands-on cooking class.,"cooking, learning, experience, date night","adult, partner, friend, parent",experience,50,150,yes
+G139,Sous vide precision cooker,Cook steak and fish to exact temperatures.,"cooking, technology, steak, kitchen gadgets","adult, partner, parent",practical,80,120,no
+G140,Air fryer accessory kit,"Liners, racks, and a recipe booklet for air fryer owners.","cooking, air fryer, kitchen gadgets, healthy eating","adult, parent, coworker",practical,20,30,no
+G141,Personalized apron,Canvas apron embroidered with a name or nickname.,"cooking, grilling, baking, personalized, kitchen","adult, parent, partner, senior",sentimental,25,40,no
+G142,Global flavors spice subscription (3 months),New spice blends and recipes from a different country each month.,"cooking, spices, travel, culture, foodie","adult, friend, partner",consumable,40,60,no
+G143,Taco night kit,"Tortilla press, salsa bowls, and seasoning blends.","cooking, mexican food, entertaining, family","adult, parent, friend",fun,30,45,no
+G144,Grill tool set in carry case,"Spatula, tongs, fork, and brush in a sturdy case.","grilling, bbq, cooking, outdoors","adult, parent, coworker",practical,35,55,no
+G145,BBQ rub and sauce sampler,Regional rubs and sauces from Texas to Carolina.,"grilling, bbq, smoking meat, spicy food, foodie","adult, parent, friend, coworker",consumable,25,40,no
+G146,Cedar grilling planks,Planks that add smoky flavor to salmon and veggies.,"grilling, bbq, seafood, cooking","adult, parent, coworker",consumable,15,25,no
+G147,Cast iron grill press,"Weighted press for burgers, paninis, and bacon.","grilling, bbq, cooking, kitchen","adult, parent",practical,20,30,no
+G148,Wireless grill thermometer,Bluetooth probe that alerts a phone when meat is done.,"grilling, bbq, smoking meat, technology","adult, parent, partner",practical,50,75,no
+G149,Pitmaster BBQ cookbook,"Highly rated guide to smoking brisket, ribs, and pork.","grilling, bbq, smoking meat, books, cooking","adult, parent",practical,20,30,no
+G150,Stand mixer pasta or ice cream attachment,Attachment that adds a new skill to an existing stand mixer.,"baking, cooking, kitchen, stand mixer","adult, parent, partner",practical,50,75,no
+G151,Bread baking starter set,"Banneton, scraper, lame, and proofing cloth.","baking, bread, sourdough, hobby","adult, friend, parent",practical,25,40,no
+G152,Cookie decorating kit,"Piping bags, tips, sprinkles, and cutters for decorated cookies.","baking, decorating, holidays, family, crafts","adult, teen, kid, parent",fun,20,30,no
+G153,Silicone baking mat set,Reusable non-stick mats for cookies and pastry.,"baking, kitchen, sustainable","adult, coworker, friend",practical,15,25,no
+G154,Vintage-style cake stand,Glass or ceramic stand for showing off cakes.,"baking, entertaining, home decor, hosting","adult, parent, friend",practical,25,40,no
+G155,Baking cookbook from a famous bakery,"Recipes for breads, pastries, and cakes.","baking, books, desserts, cooking","adult, friend, teen",practical,20,30,no
+G156,Macaron baking kit,"Mats, piping tips, and guide for French macarons.","baking, french, desserts, challenge, diy","adult, teen, friend",fun,25,40,no
+G157,Pour-over coffee set,"Ceramic dripper, filters, and a gooseneck kettle.","coffee, coffee lover, kitchen, morning routine","adult, friend, partner, coworker",practical,50,75,no
+G158,Burr coffee grinder,Consistent grind for better-tasting coffee.,"coffee, coffee lover, kitchen gadgets","adult, partner, friend",practical,40,60,no
+G159,French press,Classic stainless or glass press for rich coffee.,"coffee, coffee lover, kitchen","adult, coworker, friend, teen",practical,25,40,no
+G160,Coffee sampler from specialty roasters,Four small bags of single-origin beans to taste and compare.,"coffee, coffee lover, foodie, consumable","adult, coworker, client, friend",consumable,30,45,no
+G161,Cold brew coffee maker,Pitcher with filter for smooth cold brew at home.,"coffee, cold brew, summer, kitchen","adult, friend, coworker, teen",practical,20,30,no
+G162,Milk frother,Handheld or electric frother for lattes at home.,"coffee, latte, morning routine, kitchen gadgets","adult, coworker, friend, parent",practical,15,25,no
+G163,Coffee lover's mug and beans set,A handmade mug paired with a bag of fresh beans.,"coffee, coffee lover, office, mug","coworker, friend, client, adult",consumable,25,40,no
+G164,Espresso cups and saucers set,Set of four small cups for espresso drinkers.,"coffee, espresso, entertaining, kitchen","adult, partner, parent",practical,20,30,no
+G165,Coffee table book about coffee,Illustrated book on coffee origins and brewing.,"coffee, coffee lover, books, learning","adult, friend, coworker",practical,20,30,no
+G166,Smart temperature-control mug,Mug that keeps coffee at a set temperature.,"coffee, tea, technology, office, work from home","adult, coworker, parent, partner",practical,100,150,no
+G167,Coffee shop gift card ($15-25),A small gift card to a favorite local café.,"coffee, coffee lover, office, thank you","coworker, teen, friend, client, any",consumable,15,25,yes
+G168,Tea infuser mug with lid,Mug with a built-in strainer for loose-leaf tea.,"tea, office, relaxing, self-care","adult, coworker, friend, teen",practical,15,25,no
+G169,Matcha starter kit,"Bamboo whisk, bowl, scoop, and ceremonial-grade matcha.","tea, matcha, japanese, self-care, wellness","adult, friend, teen, partner",practical,35,55,no
+G170,Electric gooseneck kettle,Variable-temperature kettle for tea and pour-over coffee.,"tea, coffee, kitchen gadgets","adult, partner, parent",practical,50,75,no
+G171,Herbal sleep tea gift box,Chamomile and lavender blends for winding down.,"tea, sleep, relaxing, self-care, wellness","adult, coworker, friend, parent",consumable,15,25,no
+G172,Wine tasting experience for two,Guided tasting at a local winery or wine bar.,"wine, date night, experience, couples","partner, parent, adult",experience,60,90,no
+G173,Insulated wine tumblers (set of 2),Stemless tumblers that keep wine cold outdoors.,"wine, outdoors, patio, entertaining","adult, friend, coworker",practical,20,30,no
+G174,Wine journal and tasting notes,Book for recording wines tried and favorites.,"wine, journaling, learning, foodie","adult, friend, partner",practical,15,25,no
+G175,Home beer brewing kit,One-gallon kit to brew a first batch of craft beer.,"beer, brewing, diy, hobby, craft beer","adult, friend, partner",fun,40,60,no
+G176,Craft beer tasting glasses set,"Glasses shaped for IPAs, stouts, and lagers.","beer, craft beer, entertaining","adult, friend, parent",practical,25,40,no
+G177,Bourbon barrel-aged maple syrup and coffee set,Breakfast treats with a whiskey-barrel twist.,"bourbon, coffee, breakfast, foodie","adult, parent, client",consumable,30,45,no
+G178,Cocktail smoker kit,Torch-ready smoker top and wood chips for smoked cocktails.,"cocktails, whiskey, bourbon, entertaining","adult, partner, friend",fun,30,45,no
+G179,Golf ball monogramming (dozen premium balls),Premium balls printed with initials or a logo.,"golf, sports, personalized, corporate","adult, parent, client, coworker",practical,35,55,no
+G180,Golf rangefinder,Laser rangefinder that measures distance to the pin.,"golf, sports, technology","adult, parent, partner",practical,120,180,no
+G181,Putting green mat for home or office,Indoor putting mat with auto ball return.,"golf, sports, office, practice","adult, parent, coworker",fun,30,45,no
+G182,Golf towel and divot tool set,"Embroidered towel, divot repair tool, and ball marker.","golf, sports, personalized, accessories","adult, parent, coworker, client",practical,20,30,no
+G183,Golf training aid (swing trainer),Weighted swing trainer to build tempo and strength.,"golf, sports, practice, fitness","adult, parent",practical,30,45,no
+G184,Round of golf gift card,Gift card toward a round at a local course.,"golf, sports, experience","adult, parent, client",experience,50,150,yes
+G185,Golf travel accessories kit,"Shoe bag, valuables pouch, and tee organizer.","golf, travel, sports, organization","adult, parent, client",practical,25,40,no
+G186,Golf glove and tee pack,Premium leather glove with a pack of wooden tees.,"golf, sports, stocking stuffer","adult, parent, coworker",practical,20,30,no
+G187,Famous golf course print,Framed print of a famous hole or their home course.,"golf, art, home decor, office, personalized","adult, parent, client",sentimental,40,60,no
+G188,Golf simulator session gift card,Hours at an indoor golf simulator lounge.,"golf, sports, experience, friends","adult, friend, coworker",experience,40,100,yes
+G189,Golf book or biography,Bestselling golf instruction or story of a legend.,"golf, books, reading, sports","adult, parent, senior",practical,15,25,no
+G190,Pickleball starter set,"Two paddles, balls, and a bag for a new player.","pickleball, sports, fitness, social, retirement","adult, senior, parent",fun,40,60,no
+G191,Video game gift card,Digital gift card for their console's game store.,"gaming, video games, console, teens","teen, adult, kid, friend",fun,20,60,yes
+G192,Wireless gaming headset,Comfortable headset with mic for online gaming.,"gaming, video games, technology, headphones","teen, adult",practical,50,75,no
+G193,Gaming mouse,"Precise, programmable mouse for PC gaming.","gaming, pc gaming, computers, technology","teen, adult",practical,30,45,no
+G194,Controller charging dock,Dock that charges two game controllers at once.,"gaming, console, organization, technology","teen, adult, kid",practical,20,30,no
+G195,Large desk mat (gaming),Extended mouse pad that covers the desk.,"gaming, pc gaming, desk setup, office","teen, adult, coworker",practical,15,25,no
+G196,Minecraft LEGO set,Building set based on Minecraft worlds.,"minecraft, lego, gaming, building, kids","kid, teen",fun,20,30,no
+G197,Minecraft official cookbook or handbook,Official guide or recipe book for Minecraft fans.,"minecraft, gaming, books, kids","kid, teen",fun,12,20,no
+G198,Video game themed hoodie,Hoodie featuring a favorite game's design.,"gaming, clothing, fandom","teen, kid, adult",fun,30,45,no
+G199,Board game: modern strategy classic,Highly rated strategy game for 2-4 players.,"board games, strategy, game night, family","adult, teen, friend, partner",fun,35,55,no
+G200,Two-player board game for couples,Strategy or puzzle game designed for two.,"board games, couples, date night, game night","partner, friend",fun,20,30,no
+G201,Tabletop RPG starter set,"Dice, rulebook, and adventure for a first role-playing campaign.","tabletop, dnd, role playing, fantasy, game night","teen, adult, friend",fun,20,30,no
+G202,Fancy polyhedral dice set,Metal or resin dice set for tabletop players.,"tabletop, dnd, role playing, gaming","teen, adult, friend",fun,15,25,no
+G203,Retro game console mini,Plug-in console preloaded with classic games.,"gaming, retro, nostalgia, video games","adult, teen, parent",fun,60,90,no
+G204,VR game or accessory,A popular VR game or comfort strap for a VR headset.,"gaming, vr, technology, video games","teen, adult",fun,25,40,no
+G205,Streaming webcam and ring light,HD webcam with light for streaming or video calls.,"gaming, streaming, technology, work from home","teen, adult, coworker",practical,50,75,no
+G206,Wireless charging stand,Charges phone upright on a desk or nightstand.,"technology, phones, office, desk setup","adult, coworker, parent, teen",practical,20,30,no
+G207,Bluetooth speaker (waterproof),"Portable speaker for the beach, pool, or shower.","music, technology, outdoors, travel","teen, adult, friend",fun,40,60,no
+G208,Smart plug set,Control lamps and devices from a phone or voice assistant.,"technology, smart home, gadgets","adult, parent, coworker",practical,20,30,no
+G209,Laptop stand,Adjustable aluminum stand for better posture.,"technology, office, work from home, ergonomics","adult, coworker, teen",practical,25,40,no
+G210,Tablet stylus,Precise stylus for note-taking and drawing on a tablet.,"technology, drawing, students, note taking","teen, adult",practical,25,40,no
+G211,Kindle cover with name,Personalized case for an e-reader.,"reading, books, technology, personalized","adult, teen, parent",practical,20,30,no
+G212,Phone camera lens kit,"Clip-on wide-angle, macro, and fisheye lenses.","photography, phones, travel, technology","teen, adult",fun,20,30,no
+G213,Personalized dog collar and leash,Engraved collar with matching leash.,"pets, dogs, dog lover, personalized","adult, friend, partner",practical,30,45,no
+G214,Dog treat subscription box (1 month),Box of toys and treats sized for their dog.,"pets, dogs, dog lover, subscription","adult, friend, coworker",consumable,25,40,no
+G215,Puzzle feeder toy for dogs,Slow feeder that keeps smart dogs busy.,"pets, dogs, dog lover, toys","adult, friend",fun,15,25,no
+G216,Dog-themed coffee mug,Mug featuring their dog's breed.,"pets, dogs, dog lover, coffee, office","adult, coworker, friend",fun,15,25,no
+G217,Custom dog breed ornament or sign,Ornament or sign with their dog's name and breed.,"pets, dogs, dog lover, personalized, holidays","adult, friend, parent",sentimental,20,30,no
+G218,Dog DNA test kit,Reveals breed mix and health insights.,"pets, dogs, dog lover, science","adult, partner, friend",fun,60,90,no
+G219,Orthopedic dog bed,Memory-foam bed for older or larger dogs.,"pets, dogs, senior dog, comfort","adult, parent",practical,50,75,no
+G220,Cat tree (compact),Small climbing tower with scratch posts.,"pets, cats, cat lover, apartment","adult, friend",practical,40,60,no
+G221,Cat lover's book or mug,A funny or charming cat book or mug.,"pets, cats, cat lover, humor","adult, coworker, friend",fun,12,20,no
+G222,Interactive cat laser or feather toy,Automatic toy that keeps cats playing.,"pets, cats, cat lover, toys","adult, friend",fun,15,25,no
+G223,Custom cat portrait mug,Mug printed with an illustration of their cat.,"pets, cats, cat lover, personalized, coffee","adult, friend, partner",sentimental,20,30,no
+G224,Pet camera with treat tosser,Lets owners see and treat pets from their phone.,"pets, dogs, cats, technology","adult, partner",practical,60,90,no
+G225,Pet memorial keepsake,Paw print frame or engraved stone for a lost pet.,"pets, sympathy, memorial, grief, dogs, cats","adult, friend, coworker",sentimental,25,40,no
+G226,Aquarium decoration and care kit,"Plants, decor, and water-test strips for fish tanks.","pets, fish, aquarium, hobby","adult, teen, kid",practical,20,30,no
+G227,Horse lover's gift set,Grooming kit or horse-themed decor for riders.,"horses, equestrian, riding, pets","adult, teen, kid",fun,25,40,no
+G228,Adjustable dumbbells (pair),Space-saving weights for home workouts.,"fitness, gym, strength training, home workout","adult, partner",practical,80,120,no
+G229,Resistance bands set,Bands with handles and door anchor for workouts anywhere.,"fitness, home workout, travel, strength training","adult, teen, coworker",practical,20,30,no
+G230,Foam roller,Textured roller for muscle recovery and stretching.,"fitness, running, recovery, yoga","adult, teen, friend",practical,20,30,no
+G231,Running socks and anti-blister kit,Performance socks plus blister care for runners.,"running, fitness, marathon","adult, teen, friend",practical,20,30,no
+G232,Fitness tracker band,"Tracks steps, sleep, and heart rate.","fitness, health, running, technology, wellness","adult, teen, parent",practical,50,75,no
+G233,Insulated gym water bottle,Large bottle that keeps water cold all day.,"fitness, gym, hydration, hiking","adult, teen, coworker",practical,25,40,no
+G234,Gym bag with shoe compartment,Durable duffel with separate shoe pocket.,"fitness, gym, sports, travel","adult, teen",practical,35,55,no
+G235,Jump rope (weighted),Speed rope for quick cardio workouts.,"fitness, cardio, boxing, home workout","adult, teen",practical,15,25,no
+G236,Yoga wheel,Prop that helps with backbends and stretching.,"yoga, fitness, stretching, wellness","adult, friend",practical,25,40,no
+G237,Yoga class pack,Pack of classes at a local yoga studio.,"yoga, fitness, wellness, experience","adult, friend, partner",experience,60,90,no
+G238,Personal training session,One-on-one session with a certified trainer.,"fitness, gym, strength training, experience","adult, partner",experience,60,90,no
+G239,Running race entry,"Entry fee for a local 5K, 10K, or half marathon.","running, fitness, marathon, experience","adult, teen, friend",experience,30,45,no
+G240,Cycling phone mount and bike light set,Handlebar phone mount plus front and rear lights.,"cycling, biking, safety, commuting","adult, teen",practical,25,40,no
+G241,Rock climbing day pass and lesson,Intro lesson and gear rental at a climbing gym.,"climbing, fitness, adventure, experience","adult, teen, friend",experience,30,45,no
+G242,Pilates ring and mini ball set,Props for at-home Pilates workouts.,"pilates, fitness, home workout, wellness","adult, friend",practical,20,30,no
+G243,Smart jump rope or fitness gadget,Counts jumps and calories with an app.,"fitness, technology, cardio","adult, teen",fun,30,45,no
+G244,Swim goggles and cap set,Anti-fog goggles and silicone cap.,"swimming, fitness, sports","adult, teen, kid",practical,20,30,no
+G245,Tennis racket grip and ball set,"Overgrips, dampeners, and a can of balls.","tennis, sports, fitness","adult, teen",practical,15,25,no
+G246,Bookstore gift card,Gift card to an independent bookstore.,"reading, books, bookworm","adult, teen, coworker, friend, any",consumable,15,50,yes
+G247,Book light (rechargeable),Clip-on light for reading in bed.,"reading, books, bookworm, night","adult, teen, senior, kid",practical,15,25,no
+G248,Personalized bookmark (leather or metal),Engraved bookmark with a name or quote.,"reading, books, personalized, bookworm","adult, teen, coworker, friend",sentimental,12,20,no
+G249,Reading journal,"Log books read, ratings, and favorite quotes.","reading, books, journaling, bookworm","adult, teen, friend",practical,15,25,no
+G250,Book of the Month subscription (3 months),New hardcover selected each month.,"reading, books, fiction, subscription","adult, friend, partner",consumable,45,60,no
+G251,Book-scented candle,Candle that smells like an old library.,"reading, books, bookworm, cozy, candles","adult, friend, coworker",fun,15,25,no
+G252,Bookends (decorative),"Heavy, stylish bookends for a shelf.","reading, books, home decor, office","adult, coworker, parent",practical,25,40,no
+G253,Signed or special edition book,Collector's edition of a favorite book.,"reading, books, collector, fiction","adult, teen, partner",sentimental,30,45,no
+G254,Audiobook subscription gift (3 months),Credits for audiobooks on their favorite app.,"reading, audiobooks, commuting, books","adult, coworker, parent",consumable,40,50,no
+G255,Reading pillow with arms,Backrest pillow for reading in bed.,"reading, cozy, comfort, bookworm","adult, teen, senior",practical,30,45,no
+G256,Fountain pen starter set,Smooth fountain pen with ink cartridges.,"writing, journaling, pens, calligraphy, office","adult, coworker, client",practical,25,40,no
+G257,Writing prompt book for aspiring authors,Daily prompts to build a writing habit.,"writing, creativity, journaling, authors","adult, teen",practical,12,20,no
+G258,Mystery puzzle game book,Interactive book where readers solve a case.,"reading, mystery, puzzles, true crime","adult, teen, friend",fun,15,25,no
+G259,Gardening tool set with tote,"Trowel, pruners, gloves, and kneeler in a tote.","gardening, plants, outdoors, garden","adult, parent, senior",practical,30,45,no
+G260,Heirloom seed collection,"Vegetable, herb, or flower seeds with planting guide.","gardening, plants, vegetables, garden","adult, parent, senior, friend",practical,15,25,no
+G261,Raised garden bed kit,Easy-assemble bed for vegetables and herbs.,"gardening, vegetables, backyard, garden","adult, parent",practical,50,75,no
+G262,Bonsai tree starter kit,Young bonsai with tools and care guide.,"gardening, bonsai, plants, relaxing","adult, coworker, teen",practical,30,45,no
+G263,Terrarium kit,"Glass container, soil, and moss to build a mini garden.","plants, gardening, crafts, apartment, decor","adult, teen, coworker, friend",fun,25,40,no
+G264,Personalized garden stake or stone,Engraved marker for a garden bed or memorial.,"gardening, personalized, garden, memorial","parent, senior, adult",sentimental,20,30,no
+G265,Kneeling garden bench,Foldable bench that flips into a kneeler.,"gardening, garden, senior, comfort","senior, parent",practical,35,55,no
+G266,Hanging planter set,Macrame or ceramic hanging planters for indoor plants.,"plants, home decor, apartment, houseplants","adult, friend, coworker",practical,20,30,no
+G267,Rare houseplant (monstera or similar),A statement plant for plant collectors.,"plants, houseplants, plant lover, home decor","adult, friend, partner",practical,30,45,no
+G268,"Plant care kit (mister, food, moisture meter)",Tools to keep houseplants healthy.,"plants, houseplants, plant lover, apartment","adult, coworker, friend",practical,15,25,no
+G269,Bird bath or garden ornament,Decorative bird bath or sculpture for the garden.,"gardening, birdwatching, garden, decor","parent, senior, adult",practical,40,60,no
+G270,"Gardening gloves (leather, premium)",Thorn-proof gloves for serious gardeners.,"gardening, garden, roses","adult, parent, senior",practical,20,30,no
+G271,Flower bulb gift box,Tulip or daffodil bulbs to plant for spring.,"gardening, flowers, spring, garden","parent, senior, adult",practical,20,30,no
+G272,Mushroom growing kit,Grow oyster mushrooms on the kitchen counter.,"gardening, cooking, science, diy","adult, teen, friend",fun,20,30,no
+G273,Self-watering windowsill herb planter,"Grow basil, mint, and parsley indoors.","gardening, herbs, cooking, apartment","adult, coworker, friend",practical,20,30,no
+G274,Carry-on luggage (hard shell),Durable spinner carry-on for frequent flyers.,"travel, luggage, business travel","adult, partner, parent",practical,100,150,no
+G275,Travel neck pillow and eye mask set,Memory foam pillow with eye mask and earplugs.,"travel, flying, sleep, comfort","adult, teen, parent, coworker",practical,20,30,no
+G276,Universal travel adapter,One adapter for outlets in 150+ countries.,"travel, international, technology","adult, teen, coworker, client",practical,20,30,no
+G277,Hanging toiletry bag,Organized bag that hangs on a hotel door.,"travel, organization, business travel","adult, partner, parent",practical,20,30,no
+G278,Personalized passport cover and luggage tag,Leather passport holder and matching tag.,"travel, personalized, international","adult, partner, friend",sentimental,25,40,no
+G279,Travel journal,Journal with prompts for trips and memories.,"travel, journaling, memories, adventure","adult, teen, friend, partner",sentimental,15,25,no
+G280,Portable luggage scale,Avoid overweight bag fees.,"travel, flying, gadgets","adult, parent, coworker",practical,12,20,no
+G281,Compression packing cubes,Cubes that squeeze clothes to save space.,"travel, packing, organization","adult, teen, friend",practical,20,30,no
+G282,Airport lounge day pass,One-time access to an airport lounge.,"travel, flying, luxury, experience","adult, partner, client",experience,40,60,no
+G283,Experience gift card (activities marketplace),Gift card for tours and activities in many cities.,"travel, experience, adventure","adult, partner, friend",experience,50,150,yes
+G284,Push-pin travel map (framed),Map with pins to mark places visited.,"travel, maps, home decor, adventure","adult, partner, friend",sentimental,40,60,no
+G285,Travel-size toiletry kit with luxury brands,Mini skincare and grooming products for trips.,"travel, self-care, skincare, grooming","adult, partner",consumable,25,40,no
+G286,Noise-cancelling over-ear headphones,Quiet flights and focused work.,"travel, music, flying, work, technology","adult, partner, teen",practical,150,225,no
+G287,Anti-theft travel crossbody bag,Slash-proof bag with RFID blocking.,"travel, safety, city travel","adult, parent",practical,30,45,no
+G288,Road trip snack and game kit,"Snacks, car games, and a playlist card.","travel, road trip, family, fun","adult, teen, family, friend",fun,20,30,no
+G289,Guitar accessories kit,"Picks, capo, strap, tuner, and string winder.","music, guitar, instruments","teen, adult",practical,25,40,no
+G290,Guitar lessons (online subscription),Year of guided video lessons for beginners.,"music, guitar, learning, instruments","teen, adult, kid",experience,60,90,no
+G291,Personalized guitar pick tin,Engraved tin with custom picks.,"music, guitar, personalized","teen, adult, partner",sentimental,15,25,no
+G292,Vinyl record storage crate,Wooden crate for storing records.,"music, vinyl, records, home decor","adult, teen, partner",practical,30,45,no
+G293,Record cleaning kit,Brush and solution to keep vinyl sounding great.,"music, vinyl, records, audiophile","adult, partner",practical,15,25,no
+G294,Concert poster print of a favorite band,Framed print of a classic gig poster.,"music, art, home decor, concerts","adult, teen, partner",sentimental,25,40,no
+G295,Music streaming subscription (6 months),Ad-free music for their favorite service.,"music, streaming, technology","teen, adult",consumable,50,70,no
+G296,Electronic keyboard (beginner),61-key keyboard with lessons built in.,"music, piano, learning, instruments","kid, teen, adult",practical,100,150,no
+G297,Kalimba (thumb piano),Easy-to-learn instrument with a calming sound.,"music, instruments, relaxing, learning","teen, adult, kid",fun,20,30,no
+G298,Drumsticks and practice pad,Practice pad for quiet drumming at home.,"music, drums, instruments, practice","teen, kid, adult",practical,20,30,no
+G299,Karaoke microphone (Bluetooth),Wireless mic with built-in speaker.,"music, singing, parties, karaoke","teen, kid, adult, friend",fun,25,40,no
+G300,Music history or band biography book,Bestselling memoir or history of a genre.,"music, books, reading, rock, history","adult, parent",practical,15,25,no
+G301,Personalized family name sign,Wooden sign with the family name and year.,"family, home decor, personalized, parents","parent, senior",sentimental,35,55,no
+G302,Grandkids handprint keepsake kit,Clay kit to capture kids' handprints.,"family, grandparents, kids, memories, diy","parent, senior",sentimental,20,30,no
+G303,Mom's recipe cutting board,Board engraved with a handwritten family recipe.,"family, cooking, personalized, mom, memories","parent, senior",sentimental,40,60,no
+G304,Dad's toolbox essentials,"Quality multi-tool, tape measure, and flashlight.","tools, diy, home improvement, dad","parent, adult",practical,35,55,no
+G305,Leatherman-style multi-tool,Pocket multi-tool for fixes on the go.,"tools, diy, outdoors, everyday carry, dad","adult, parent, partner",practical,40,60,no
+G306,"Slippers (memory foam, moccasin style)","Warm, supportive slippers for home.","cozy, home, comfort, winter","parent, senior, adult, partner",practical,30,45,no
+G307,Weekend breakfast-in-bed tray,Bamboo tray with folding legs.,"breakfast, cozy, home, pampering, mom","parent, partner, senior",practical,25,40,no
+G308,Photo calendar with family pictures,Custom calendar with a family photo each month.,"family, photos, personalized, grandparents","parent, senior",sentimental,20,30,no
+G309,Monogrammed robe,Plush robe embroidered with initials.,"pampering, self-care, home, personalized","parent, partner, adult",luxury,50,75,no
+G310,Heated throw blanket,Electric throw with adjustable warmth.,"cozy, winter, home, comfort","parent, senior, adult, partner",practical,40,60,no
+G311,Fresh flower subscription (3 deliveries),Seasonal bouquets delivered to their door.,"flowers, home decor, mom, pampering","parent, partner, senior",consumable,90,135,no
+G312,Massage chair pad,Shiatsu cushion for back and neck.,"relaxing, comfort, self-care, back pain","parent, senior, adult",practical,60,90,no
+G313,Couples massage,Side-by-side massage at a local spa.,"couples, date night, spa, relaxing, anniversary",partner,experience,150,225,no
+G314,Personalized anniversary book,Illustrated book telling the couple's story.,"anniversary, love, personalized, couples",partner,sentimental,30,45,no
+G315,Love letter or 52 reasons deck,Card deck listing reasons you love them.,"love, anniversary, valentines, couples, diy",partner,sentimental,15,25,no
+G316,Matching couples pajamas,Cozy matching sleepwear sets.,"couples, cozy, holidays, fun",partner,fun,40,60,no
+G317,Engraved coordinates bracelet,Bracelet engraved with a meaningful location.,"jewelry, anniversary, personalized, love","partner, friend",sentimental,30,45,no
+G318,Dinner at a nice restaurant (gift card),Gift card to a restaurant they've wanted to try.,"date night, food, couples, experience","partner, parent, friend",experience,75,200,yes
+G319,Couples bucket list journal,Prompts for adventures to plan together.,"couples, travel, adventure, anniversary, planning",partner,sentimental,15,25,no
+G320,Dance class for two,"Salsa, swing, or ballroom lessons as a couple.","couples, dance, date night, experience",partner,experience,50,75,no
+G321,Paint-and-sip class for two,Guided painting night with drinks.,"couples, painting, art, date night, experience","partner, friend",experience,60,90,no
+G322,Rose gold or sterling initial necklace,Dainty necklace with an initial pendant.,"jewelry, personalized, love, valentines","partner, teen, friend",sentimental,30,45,no
+G323,Cufflinks (engraved),Classic cufflinks engraved with initials or a date.,"fashion, wedding, anniversary, personalized, formal","partner, adult, parent",sentimental,40,60,no
+G324,Perfume or cologne discovery set,Sampler of fragrances to find a new favorite.,"fragrance, self-care, luxury, grooming","partner, adult, teen",luxury,30,45,no
+G325,Silk pillowcase set,Silk pillowcases that are gentle on hair and skin.,"beauty, sleep, self-care, luxury","partner, adult, parent",luxury,40,60,no
+G326,Beard grooming kit,"Oil, balm, comb, and scissors for beard care.","grooming, beard, self-care","partner, adult",practical,25,40,no
+G327,Kids art easel,Two-sided easel with chalkboard and whiteboard.,"art, drawing, creativity, kids",kid,fun,40,60,no
+G328,LEGO creative brick box,Big box of classic bricks for open-ended building.,"lego, building, creativity, kids",kid,fun,30,45,no
+G329,Kids coding robot,Screen-free robot that teaches coding basics.,"coding, robots, stem, kids, technology",kid,fun,50,75,no
+G330,Snap circuits electronics kit,Build working circuits without soldering.,"science, electronics, stem, kids, building","kid, teen",fun,30,45,no
+G331,Kids microscope,Real microscope with slides for young scientists.,"science, stem, nature, kids",kid,fun,40,60,no
+G332,Dinosaur excavation kit,Dig out dinosaur skeleton replicas.,"dinosaurs, science, kids, digging",kid,fun,15,25,no
+G333,Kids cookbook and baking set,Kid-friendly recipes with real utensils.,"cooking, baking, kids, learning",kid,fun,25,40,no
+G334,Ride-on or kick scooter (light-up wheels),Scooter with LED wheels for younger kids.,"outdoors, active, scooter, kids",kid,fun,40,60,no
+G335,Kids walkie-talkies,Long-range walkie-talkies for outdoor play.,"outdoors, play, adventure, kids",kid,fun,20,30,no
+G336,Children's book set (age-matched),Bundle of award-winning books for their age.,"reading, books, kids, learning",kid,practical,20,30,no
+G337,Plush toy (high quality),"Soft, durable stuffed animal.","toys, cuddly, kids, comfort",kid,fun,15,25,no
+G338,Kids headphones (volume-limited),Safe-volume headphones for tablets.,"technology, music, travel, kids",kid,practical,20,30,no
+G339,Craft kit (friendship bracelets or slime),All-in-one kit for a creative afternoon.,"crafts, diy, kids, creativity","kid, teen",fun,15,25,no
+G340,Marble run building set,Build tracks and watch marbles race.,"building, stem, kids, engineering",kid,fun,30,45,no
+G341,Kids sports equipment (ball and goal set),"Soccer, basketball, or t-ball starter set.","sports, outdoors, active, kids",kid,fun,25,40,no
+G342,Glow-in-the-dark star ceiling kit,Stars and planets for a bedroom ceiling.,"space, astronomy, room decor, kids",kid,fun,12,20,no
+G343,Kids camera (digital),Durable camera made for kids.,"photography, technology, creativity, kids",kid,fun,30,45,no
+G344,Puzzle (100-300 pieces),Age-appropriate jigsaw featuring animals or maps.,"puzzles, kids, family, learning",kid,fun,12,20,no
+G345,Robot building kit for kids 10+,Build and program a robot with an app.,"robots, coding, stem, building, technology","kid, teen",fun,40,60,no
+G346,Polaroid-style photo printer,Prints phone photos as stickers or mini prints.,"photography, phones, crafts, room decor",teen,fun,50,75,no
+G347,Clip-on ring light for phone,Light for selfies and videos.,"social media, photography, content creation",teen,fun,15,25,no
+G348,Graphic novel or manga set,Popular series volumes for teen readers.,"reading, manga, anime, comics, books","teen, kid",fun,20,30,no
+G349,Anime-themed merch,"Poster, figure, or hoodie from a favorite anime.","anime, manga, fandom, room decor",teen,fun,20,30,no
+G350,Teen skincare and spa kit,"Gentle face masks, cleanser, and headband.","skincare, self-care, beauty, spa",teen,consumable,20,30,no
+G351,Hair styling tool (mini straightener),Travel-size straightener or curling iron.,"hair, beauty, styling","teen, adult",practical,25,40,no
+G352,Trendy crossbody or belt bag,Compact bag for phone and essentials.,"fashion, accessories, style","teen, adult",fun,20,30,no
+G353,Sneaker cleaning kit,Brushes and solution for keeping sneakers fresh.,"sneakers, fashion, style","teen, adult",practical,15,25,no
+G354,Portable phone charger (cute design),Slim power bank in a fun design.,"technology, phones, accessories",teen,practical,20,30,no
+G355,Dorm or bedroom mini fridge,Compact fridge for drinks and snacks.,"college, dorm, room, snacks",teen,practical,60,90,no
+G356,College dorm essentials bundle,"Shower caddy, desk lamp, and organizer.","college, dorm, organization, graduation",teen,practical,40,60,no
+G357,Learner driver car kit,"Phone mount, emergency kit, and keychain.","driving, cars, safety, new driver",teen,practical,30,45,no
+G358,Concert ticket gift card,Gift card toward a live show.,"music, concerts, experience, fun","teen, adult",experience,50,150,yes
+G359,Skateboard (complete),Ready-to-ride skateboard for beginners.,"skateboarding, sports, outdoors","teen, kid",fun,50,75,no
+G360,Teen journal with lock or prompts,Guided journal for reflection and goals.,"journaling, writing, self-care, mental health",teen,practical,15,25,no
+G361,Sports team jersey,Jersey of their favorite team and player.,"sports, fandom, football, basketball, soccer","teen, kid, adult",fun,60,90,no
+G362,Phone case (custom),Personalized phone case with a photo or name.,"phones, personalized, accessories","teen, adult",fun,20,30,no
+G363,Escape room tickets,Group booking at a local escape room.,"puzzles, experience, friends, adventure","teen, adult, friend, coworker",experience,30,45,no
+G364,Desk plant in self-watering pot,Low-maintenance plant for an office desk.,"plants, office, desk, decor","coworker, client, friend",practical,15,25,no
+G365,Gourmet popcorn tin,Mixed flavors in a shareable tin.,"snacks, office, sharing, holidays","coworker, client, any",consumable,20,30,no
+G366,Desk fidget toy set,Quiet fidget toys for meetings and focus.,"office, stress relief, desk, fun","coworker, teen",fun,10,15,no
+G367,Office survival kit,"Snacks, hand cream, and a funny note in a tin.","office, humor, snacks, coworkers",coworker,fun,15,25,no
+G368,Hot cocoa bomb set,Chocolate spheres that melt into hot cocoa.,"chocolate, winter, holidays, treats","coworker, friend, kid, teen",consumable,15,25,no
+G369,Mini desk whiteboard,Small whiteboard for to-do lists.,"office, organization, planning, desk","coworker, teen",practical,12,20,no
+G370,Desk calendar or planner,Undated planner for goals and schedules.,"planning, organization, office, productivity","coworker, adult, teen",practical,15,25,no
+G371,Holiday cookie tin from a bakery,Assorted cookies baked by a local bakery.,"cookies, sweets, holidays, treats, office","coworker, client, any",consumable,15,25,no
+G372,Cozy desk throw blanket,Small blanket for chilly offices.,"office, cozy, winter, comfort","coworker, adult",practical,15,25,no
+G373,Reusable lunch bag and container set,Insulated bag with leak-proof containers.,"office, lunch, sustainable, healthy eating","coworker, adult, teen",practical,20,30,no
+G374,Mug warmer,Plate that keeps coffee or tea warm at the desk.,"coffee, tea, office, desk","coworker, adult",practical,15,25,no
+G375,Notebook and gel pen set,Nice notebook with smooth colored pens.,"office, writing, planning, stationery","coworker, teen",practical,12,20,no
+G376,Funny desk sign,Witty sign for an office desk.,"office, humor, decor","coworker, friend",fun,12,20,no
+G377,Bag of locally roasted coffee beans,A 12 oz bag from a neighborhood roaster.,"coffee, coffee lover, local, office","coworker, friend, client, any",consumable,12,15,no
+G378,Mini succulent in a ceramic pot,"A tiny, nearly unkillable desk plant.","plants, succulents, office, desk","coworker, friend, teen, any",practical,8,12,no
+G379,Coffee lover's novelty socks,Socks covered in coffee cups or beans.,"coffee, humor, cozy, office","coworker, friend, teen",fun,10,15,no
+G380,Coffee scoop and bag clip set,Brass scoop with a clip to keep beans fresh.,"coffee, coffee lover, kitchen, office","coworker, friend",practical,10,15,no
+G381,Mini Bluetooth desk speaker,Small speaker for music at the desk.,"music, technology, office","coworker, teen",practical,15,25,no
+G382,Gourmet gift basket (cheese and charcuterie),"Curated meats, cheeses, and crackers.","foodie, entertaining, sharing, corporate gifting, thank you","client, coworker, parent",consumable,60,90,no
+G383,Premium chocolate gift box,Box of chocolates from a well-known chocolatier.,"chocolate, sweets, thank you, corporate gifting","client, coworker, partner, any",consumable,30,45,no
+G384,Branded or engraved leather portfolio,Leather padfolio for meetings.,"office, business, professional, corporate gifting","client, coworker, adult",practical,40,60,no
+G385,Desk clock (wood or brass),Elegant clock for an executive desk.,"office, decor, professional, corporate gifting","client, coworker, adult",practical,30,45,no
+G386,Charitable donation in their name,Donation to a cause with a card to the recipient.,"charity, giving back, corporate gifting, thank you","client, coworker, any",sentimental,25,100,yes
+G387,Local artisan snack box,Snacks from small businesses in your city.,"snacks, local, foodie, corporate gifting","client, coworker, friend",consumable,40,60,no
+G388,Engraved pen (executive),Weighted metal pen engraved with a name.,"writing, office, professional, personalized, corporate gifting","client, coworker, graduate",practical,30,45,no
+G389,Holiday tea and honey gift set,Premium teas with raw honey.,"tea, holidays, thank you, corporate gifting","client, coworker, any",consumable,30,45,no
+G390,Coffee table book (city or design),Beautiful photo book about their city or design.,"books, art, design, home decor, corporate gifting","client, adult",practical,35,55,no
+G391,Premium olive oil and balsamic gift set,Bottles from a specialty producer.,"cooking, foodie, corporate gifting, thank you","client, coworker, parent",consumable,40,60,no
+G392,Wireless charging pad (premium),Sleek charger for a client's desk.,"technology, office, corporate gifting","client, coworker",practical,30,45,no
+G393,Insulated tumbler (engraved),Engraved tumbler that keeps drinks hot or cold.,"coffee, office, personalized, corporate gifting, travel","client, coworker, adult",practical,25,40,no
+G394,Headlamp (rechargeable),Bright hands-free light for camping and running.,"camping, hiking, outdoors, running","adult, teen, parent",practical,25,40,no
+G395,Trekking poles,Lightweight adjustable poles for hiking.,"hiking, outdoors, backpacking","adult, parent, senior",practical,40,60,no
+G396,Hiking trail guidebook for their region,Guide to the best local trails.,"hiking, outdoors, nature, books","adult, parent, friend",practical,15,25,no
+G397,Merino wool hiking socks (3 pairs),"Warm, odor-resistant socks.","hiking, outdoors, running, winter","adult, teen, parent",practical,30,45,no
+G398,Portable water filter,Filter straw or bottle for safe drinking water.,"hiking, camping, backpacking, outdoors","adult, teen",practical,20,30,no
+G399,Camping cookware set,Nesting pots and utensils for camp cooking.,"camping, cooking, backpacking, outdoors","adult, parent, friend",practical,30,45,no
+G400,Camp chair (lightweight),Packable chair for campsites and concerts.,"camping, outdoors, concerts, beach","adult, parent, friend",practical,40,60,no
+G401,Kayak or paddleboard rental day,Gift card for a day on the water.,"kayaking, paddleboarding, outdoors, water sports, experience","adult, teen, partner",experience,40,60,no
+G402,Fishing tackle box starter set,"Lures, hooks, weights, and box for new anglers.","fishing, outdoors, beginner, lake","adult, teen, kid",practical,25,40,no
+G403,Fishing license gift plus local lake guide,Covers a season of fishing with a map of local spots.,"fishing, outdoors, experience","adult, teen, parent",experience,25,40,no
+G404,Fly fishing nippers and forceps set,Small tools every fly angler uses on the river.,"fly fishing, fishing, tools, outdoors","adult, parent, senior",practical,20,30,no
+G405,Fly fishing book (classic),Celebrated book on the art and stories of fly fishing.,"fly fishing, fishing, books, reading","adult, parent, senior",sentimental,15,25,no
+G406,Fly fishing hat with embroidered fly,Cap or bucket hat with a fly-fishing design.,"fly fishing, fishing, outdoors, clothing","adult, parent, senior",fun,25,40,no
+G407,Hand-tied fly assortment in a gift box,A dozen premium flies tied by a local shop.,"fly fishing, fishing, outdoors","adult, parent, senior",practical,25,40,no
+G408,Acrylic painting set with canvases,"Paints, brushes, and canvas panels.","painting, art, creativity, crafts","adult, teen, senior",practical,30,45,no
+G409,Sketchbook and drawing pencil set,Quality sketchbook with graphite pencils.,"drawing, art, sketching, creativity","teen, adult, kid",practical,20,30,no
+G410,Paint-by-numbers kit for adults,Detailed canvas with numbered paints.,"painting, art, relaxing, retirement","adult, senior, parent",fun,20,30,no
+G411,Candle making kit,"Wax, wicks, scents, and jars.","crafts, candles, diy, home decor","adult, teen, friend",fun,25,40,no
+G412,Crochet starter kit,"Hooks, yarn, and patterns for beginners.","crochet, crafts, diy, relaxing","adult, teen, senior",practical,20,30,no
+G413,Cricut-style craft supplies bundle,"Vinyl, tools, and mats for a cutting machine.","crafts, cricut, diy, personalized","adult, teen",practical,30,45,no
+G414,Air-dry clay sculpting kit,Clay and tools for making small sculptures.,"pottery, clay, art, crafts","adult, teen, kid",fun,20,30,no
+G415,Photography workshop,Local class on photo basics or editing.,"photography, learning, art, experience","adult, teen",experience,50,75,no
+G416,Camera strap (leather) and lens cloth,Comfortable strap for a DSLR or mirrorless camera.,"photography, cameras, accessories","adult, teen",practical,25,40,no
+G417,Woodworking hand tool starter set,"Chisels, mallet, and saw for beginner woodworkers.","woodworking, diy, tools, hands-on","adult, parent",practical,40,60,no
+G418,Charcuterie board with knife set,Wood board with cheese knives for hosting.,"entertaining, hosting, cheese, home","adult, friend, partner, parent",practical,30,45,no
+G419,Cozy knit throw blanket,Chunky knit throw for the couch.,"cozy, home, winter, decor","adult, parent, friend, partner",practical,35,55,no
+G420,Luxury bath bomb and salt set,Fizzing bath bombs and mineral salts.,"self-care, bath, relaxing, pampering","adult, teen, friend, partner",consumable,20,30,no
+G421,Sunrise alarm clock,Wakes you gently with gradual light.,"sleep, wellness, morning routine, technology","adult, teen, partner",practical,40,60,no
+G422,Sleep mask (silk) and earplugs,Blackout silk mask for better sleep.,"sleep, travel, self-care","adult, coworker, friend",practical,15,25,no
+G423,"Skincare gift set (gentle, unscented)","Cleanser, serum, and moisturizer trio.","skincare, self-care, beauty","adult, partner, friend",consumable,30,45,no
+G424,Manicure set (stainless),Compact grooming kit in a leather case.,"grooming, self-care, travel","adult, partner, parent",practical,20,30,no
+G425,Hand-poured candle from a local maker,Small-batch soy candle in a reusable vessel.,"candles, home, local, cozy","adult, coworker, friend, client",consumable,20,30,no
+G426,Houseplant subscription (3 months),A new easy-care plant delivered monthly.,"plants, houseplants, subscription, home decor","adult, friend, partner",consumable,60,90,no
+G427,Puzzle table mat (roll-up),Felt mat to roll up and store a jigsaw in progress.,"puzzles, home, retirement, family","adult, senior, parent",practical,20,30,no
+G428,Gratitude journal for couples or families,Prompts to share what you're thankful for.,"gratitude, journaling, family, mental health","adult, partner, parent",sentimental,15,25,no
+G429,Team logo fleece blanket,Blanket with their favorite team's logo.,"sports, fandom, cozy, football, game day","adult, parent, teen, kid",fun,30,45,no
+G430,Game day tickets,Tickets to see their team play.,"sports, fandom, experience, football, basketball, baseball","adult, teen, parent, partner",experience,60,90,no
+G431,Stadium seat cushion,Padded seat for bleachers and stadiums.,"sports, game day, comfort, fandom","adult, parent, senior",practical,25,40,no
+G432,Signed sports memorabilia (small),Autographed card or ball from a favorite player.,"sports, collector, fandom, memorabilia","adult, teen, parent",sentimental,50,75,no
+G433,Team-branded tailgate cooler,Soft cooler with their team's logo.,"sports, tailgating, fandom, outdoors","adult, parent",practical,30,45,no
+G434,Housewarming plant and doormat set,A sturdy plant and a fun doormat.,"housewarming, new home, plants, home decor","adult, friend, coworker",practical,35,55,no
+G435,Wedding keepsake box (engraved),Wooden box for cards and mementos.,"wedding, personalized, memories, newlyweds","adult, friend",sentimental,40,60,no
+G436,Newlywed first Christmas ornament,Engraved ornament with their names and year.,"wedding, holidays, newlyweds, personalized","adult, friend, partner",sentimental,15,25,no
+G437,New baby keepsake book,Memory book for baby's first year.,"new baby, baby shower, memories, family","parent, adult, friend",sentimental,25,40,no
+G438,Diaper bag backpack,Organized backpack for new parents.,"new baby, new parents, baby shower, practical","parent, adult",practical,40,60,no
+G439,Graduation photo frame (engraved),Frame with school name and year.,"graduation, milestone, personalized, photos","teen, adult, parent",sentimental,25,40,no
+G440,Retirement golf or travel journal,Log for retirement adventures and rounds played.,"retirement, travel, golf, journaling","senior, parent, adult",sentimental,15,25,no
+G441,Retirement memory book from coworkers,Book where coworkers write notes and memories.,"retirement, coworkers, memories, office","senior, adult, coworker",sentimental,25,40,no
+G442,Thank-you gift box for a mentor,"Notebook, pen, and treats with a thank-you card.","thank you, mentor, teacher, office","coworker, client, adult",sentimental,25,40,no
+G443,Teacher appreciation gift set,"Mug, gift card, and classroom supplies.","teacher, thank you, school, appreciation","adult, any",consumable,15,25,no
+G444,Birthday month subscription box,A month of small surprises for their birthday.,"birthday, fun, surprise, subscription","adult, teen, friend, partner",fun,30,45,no
+G445,Sympathy plant (peace lily),A peace lily delivered with a card.,"sympathy, grief, comfort, plants","any, adult, coworker, friend",sentimental,35,55,no
+G446,Get-well flowers and card delivery,Cheerful bouquet delivered to home or hospital.,"get well, recovery, flowers, comfort","any, adult, coworker, friend",sentimental,40,60,no

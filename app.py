@@ -72,14 +72,31 @@ with st.expander("Try an example"):
 run = go or st.session_state.pop("run", False)
 
 # ---------- results ----------
+is_refine = st.session_state.pop("is_refine", False)
 if run and st.session_state.get("request", "").strip():
-    with st.spinner("Understanding your request and searching the catalog..."):
-        st.session_state.result = find_gifts(
-            st.session_state.request.strip(), retriever, PROVIDER, API_KEY, MODEL
-        )
+    previous = st.session_state.get("result")  # saved first, so a failed refine never clears the screen
+    new = None
+    with st.spinner("Updating your picks..." if is_refine else "Understanding your request and searching the catalog..."):
+        try:
+            new = find_gifts(st.session_state.request.strip(), retriever, PROVIDER, API_KEY, MODEL)
+        except Exception as e:  # never let one bad call wipe the page
+            new = {"mode": "error", "error": str(e)[:300], "picks": []}
+    failed = new["mode"] != "ai" or not new.get("picks")
+    if previous and (is_refine or new["mode"] == "error") and failed:
+        # Keep the old picks on screen and put the text box back to match them.
+        st.session_state.pending_request = st.session_state.get("last_request", "")
+        st.session_state.refine_failed = True
+        st.rerun()
+    elif new["mode"] == "error":
+        st.error("Something went wrong. Please try again.")
+    else:
+        st.session_state.result = new
         st.session_state.last_request = st.session_state.request.strip()
 elif run:
     st.warning("Type a description first, or pick an example.")
+
+if st.session_state.pop("refine_failed", False):
+    st.warning("Couldn't get new picks just now, so your previous results are still shown. Please try again.")
 
 res = st.session_state.get("result")
 if res:
@@ -104,6 +121,8 @@ if res:
             st.markdown("**Avoiding:** " + ", ".join(skip))
 
     # Step 2: the recommendations
+    if "strong" in res["candidates"] and not res["candidates"]["strong"].any():
+        st.info("We don't have a close match for this one yet, so these are the nearest ideas in our catalog.")
     st.markdown("### Top picks")
     if res.get("summary"):
         st.caption(res["summary"])
@@ -112,7 +131,10 @@ if res:
         with st.container(border=True):
             top_l, top_r = st.columns([3, 1])
             top_l.markdown(f"#### {item['name']}")
-            top_r.markdown(f"**${item['price_low']}–${item['price_high']}**")
+            if item.get("flexible") == "yes":
+                top_r.markdown(f"**from ${item['price_low']}**  \n_you choose the amount_")
+            else:
+                top_r.markdown(f"**${item['price_low']}–${item['price_high']}**")
             st.markdown(f"_{item['description']}_")
             st.markdown(f"**Why it fits:** {pick.get('why', '')}")
             if pick.get("personal_touch"):
@@ -129,13 +151,19 @@ if res:
             # can't edit a widget's value after it's drawn, so stage it for the next run
             st.session_state.pending_request = f"{st.session_state.last_request}\nUpdate: {tweak.strip()}"
             st.session_state.run = True
+            st.session_state.is_refine = True
             st.rerun()
 
-    with st.expander(f"How this works: {len(res['candidates'])} catalog items were considered"):
+    cands = res["candidates"]
+    n_strong = int(cands["strong"].sum()) if "strong" in cands else len(cands)
+    label = (f"How this works: {n_strong} strong matches from {len(catalog)} ideas were considered"
+             if n_strong else "How this works: no strong matches, so the closest ideas were considered")
+    with st.expander(label):
         st.markdown(
             "1. **Understand** – AI turns your description into a gift profile (budget, interests, things to avoid).\n"
             "2. **Retrieve** – we search our curated catalog of "
-            f"{len(catalog)} gift ideas and filter by budget and recipient.\n"
+            f"{len(catalog)} gift ideas, keep only strong matches, and remove anything whose price range "
+            "goes over your budget.\n"
             "3. **Recommend** – AI chooses only from those catalog items and explains each pick. "
             "Anything not in the catalog is rejected, so it can't make up products."
         )

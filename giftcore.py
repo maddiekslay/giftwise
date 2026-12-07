@@ -39,6 +39,11 @@ class Retriever:
         self.vec = TfidfVectorizer(ngram_range=(1, 2), stop_words="english")
         self.matrix = self.vec.fit_transform(self.df["search_text"])
 
+    # Strong-match cutoff: an item must score at least MIN_SCORE and at least
+    # REL_SCORE x the best item's score. Weak matches never reach the AI.
+    MIN_SCORE = 0.09
+    REL_SCORE = 0.25
+
     def search(self, profile, k=15):
         df = self.df.copy()
         interests = [i.lower() for i in profile.get("interests", [])]
@@ -48,12 +53,16 @@ class Retriever:
         ).lower()
         sims = cosine_similarity(self.vec.transform([query]), self.matrix).ravel()
         df["score"] = sims
+        cutoff = max(self.MIN_SCORE, self.REL_SCORE * sims.max())
+        df["strong"] = df["score"] >= cutoff
 
-        # Budget filter: the cheapest version must fit the budget.
+        # Budget filter: the WHOLE price range must fit, so no pick can run over budget.
+        # Gift cards / donations ("flexible") pass if their smallest amount fits.
         bmax = profile.get("budget_max")
         bmin = profile.get("budget_min")
+        flexible = df["flexible"].eq("yes") if "flexible" in df else False
         if isinstance(bmax, (int, float)) and bmax > 0:
-            df = df[df["price_low"] <= bmax]
+            df = df[(df["price_high"] <= bmax) | (flexible & (df["price_low"] <= bmax))]
         if isinstance(bmin, (int, float)) and bmin > 0:
             df = df[df["price_high"] >= bmin]
 
@@ -74,7 +83,12 @@ class Retriever:
             if len(bad) > 2:
                 df = df[~df["name"].str.lower().str.contains(re.escape(bad))]
 
-        return df.sort_values("score", ascending=False).head(k)
+        df = df.sort_values("score", ascending=False)
+        strong = df[df["strong"]].head(k)
+        if not strong.empty:
+            return strong  # may be fewer than k: only strong matches go to the AI
+        # Nothing relevant at all (very niche request): send the 5 closest, flagged as weak.
+        return df[df["score"] > 0].head(5)
 
 
 def shop_link(name):
